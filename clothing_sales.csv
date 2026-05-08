@@ -1,0 +1,1001 @@
+transaction_id,customer_name,gender,product_category,brand,size,payment_method,store_location,quantity,unit_price,discount_percent,transaction_date,delivery_date
+TXN-00001,Sophia Chan,Male,Tops,Penshoppe,L,GCash,Ayala Makati,2,1066.31,10,2023-02-20,2023-03-03
+TXN-00002,Angela Torres,Female,Footwear,Penshoppe,M,Maya,SM Cebu,3,879.03,50,2023-12-18,2023-12-28
+TXN-00003,Kevin Navarro,Female,Dresses,Oxygen,M,Credit Card,BGC,3,1259.07,10,2023-07-08,2023-07-10
+TXN-00004,Sophia Chan,Female,Accessories,Penshoppe,XS,GCash,SM Cebu,5,377.57,0,2023-10-06,2023-10-09
+TXN-00005,Angela Torres,Male,Outerwear,Penshoppe,M,GCash,SM North EDSA,5,3944.88,5,2023-11-27,2023-11-29
+TXN-00006,Patricia Cruz,Male,Accessories,Zara,M,Maya,Trinoma,2,740.36,50,2023-07-03,2023-07-10
+TXN-00007,Angela Torres,Male,Accessories,Uniqlo,L,Debit Card,Robinsons Galleria,1,912.74,5,2023-02-01,2023-02-07
+TXN-00008,Daniel Ong,Female,Outerwear,SM Department Store,XS,Cash,SM Cebu,4,1346.76,25,2023-07-23,2023-08-05
+TXN-00009,Kevin Navarro,Female,Tops,Bench,L,GCash,Robinsons Galleria,1,805.31,25,2023-05-22,2023-05-28
+TXN-00010,Rosa Mendoza,Female,Footwear,Uniqlo,XL,Cash,SM Mall of Asia,2,894.35,5,2023-04-08,2023-04-17
+TXN-00011,Ryan Pascual,Male,Tops,Bench,S,GCash,Abreeza Davao,2,561.37,0,2023-03-04,2023-03-10
+TXN-00012,Angela Torres,Female,Activewear,Bench,M,Credit Card,Trinoma,1,1257.03,20,2023-08-21,2023-09-03
+TXN-00013,Kevin Navarro,Female,Dresses,Oxygen,S,Credit Card,Robinsons Galleria,4,662.69,5,2023-02-16,2023-02-19
+TXN-00014,Liza Corpus,Male,Tops,Bench,L,Credit Card,Ayala Makati,1,537.61,20,2023-12-06,2023-12-10
+TXN-00015,Miguel Ramos,Male,Accessories,H&M,L,GCash,Abreeza Davao,5,718.91,10,2023-04-19,2023-04-29
+TXN-00016,Angela Torres,Male,Dresses,Uniqlo,M,Credit Card,BGC,3,1906.86,10,2023-11-25,2023-12-04
+TXN-00017,Carlo Villanueva,Male,Tops,Penshoppe,M,GCash,BGC,5,563.53,20,2023-11-24,2023-12-01
+TXN-00018,Sophia Chan,Female,Footwear,Oxygen,XL,Credit Card,Ayala Makati,3,2684.65,5,2023-11-02,2023-11-11
+TXN-00019,Angela Torres,Male,Dresses,Bench,S,Cash,SM Cebu,2,2541.63,10,2023-01-11,2023-01-12
+TXN-00020,Ryan Pascual,Male,Tops,Zara,XS,Maya,Abreeza Davao,4,306.8,5,2023-01-26,2023-01-27
+TXN-00021,Miguel Ramos,Female,Accessories,Folded & Hung,XL,Credit Card,Robinsons Galleria,1,843.66,5,2023-06-20,2023-06-21
+TXN-00022,Camille Soriano,Male,Bottoms,H&M,L,Credit Card,Abreeza Davao,4,1546.21,10,2023-05-05,2023-05-08
+TXN-00023,Mark Aquino,Male,Dresses,Oxygen,XL,GCash,SM Cebu,1,1415.6,20,2023-03-06,2023-03-18
+TXN-00024,Angela Torres,Male,Activewear,Bench,L,Credit Card,SM North EDSA,5,732.22,5,2023-10-17,2023-10-23
+TXN-00025,Sophia Chan,Female,Dresses,Uniqlo,XL,Cash,Trinoma,5,2896.31,10,2023-04-16,2023-04-29
+TXN-00026,Christine Bautista,Female,Footwear,Penshoppe,M,Credit Card,Ayala Makati,1,1876.1,15,2023-02-05,2023-02-13
+TXN-00027,Sophia Chan,Male,Dresses,Zara,L,Debit Card,SM Cebu,4,821.59,0,2023-10-11,2023-10-20
+TXN-00028,Bryan Lim,Female,Outerwear,Folded & Hung,XL,GCash,SM North EDSA,1,1385.87,0,2023-04-17,2023-04-25
+TXN-00029,Jose Garcia,Female,Bottoms,Penshoppe,L,GCash,Abreeza Davao,2,1770.24,30,2023-10-28,2023-10-31
+TXN-00030,Camille Soriano,Male,Outerwear,Zara,S,GCash,Abreeza Davao,5,3413.9,20,2023-04-21,2023-05-01
+TXN-00031,Liza Corpus,Female,Tops,Penshoppe,M,Cash,SM Cebu,2,1267.55,10,2023-04-30,2023-05-09
+TXN-00032,Camille Soriano,Male,Footwear,H&M,S,Credit Card,Robinsons Galleria,5,3134.14,15,2023-06-18,2023-06-21
+TXN-00033,Adrian Flores,Male,Tops,Uniqlo,S,Maya,Abreeza Davao,5,942.47,0,2023-03-17,2023-03-23
+TXN-00034,Carlo Villanueva,Female,Tops,Folded & Hung,M,Cash,Robinsons Galleria,3,1466.74,15,2023-11-02,2023-11-12
+TXN-00035,Adrian Flores,Female,Tops,H&M,L,Credit Card,Robinsons Galleria,2,753.24,10,2023-01-02,2023-01-08
+TXN-00036,Maria Santos,Female,Accessories,Penshoppe,L,Credit Card,Trinoma,2,640.63,10,2023-05-22,2023-05-25
+TXN-00037,Patricia Cruz,Male,Bottoms,Bench,M,Credit Card,Robinsons Galleria,3,1743.11,5,2023-03-16,2023-03-23
+TXN-00038,Liza Corpus,Male,Accessories,Bench,L,Debit Card,SM Mall of Asia,4,693.82,0,2023-03-08,2023-03-18
+TXN-00039,Patricia Cruz,Female,Tops,Penshoppe,S,Cash,Trinoma,2,1333.05,0,2023-10-04,2023-10-16
+TXN-00040,Ryan Pascual,Male,Bottoms,Penshoppe,S,GCash,SM North EDSA,1,1365.03,50,2023-05-09,2023-05-23
+TXN-00041,Ana Reyes,Male,Footwear,SM Department Store,S,Cash,SM North EDSA,3,3053.63,10,2023-03-31,2023-04-05
+TXN-00042,Daniel Ong,Female,Outerwear,H&M,M,Debit Card,Abreeza Davao,2,1182.3,10,2023-02-26,2023-03-08
+TXN-00043,Miguel Ramos,Male,Bottoms,H&M,S,Cash,Abreeza Davao,4,840.85,0,2023-12-05,2023-12-11
+TXN-00044,Rosa Mendoza,Female,Accessories,Bench,M,Credit Card,Robinsons Galleria,2,430.51,0,2023-01-14,2023-01-23
+TXN-00045,Ryan Pascual,Male,Dresses,SM Department Store,M,GCash,Trinoma,5,790.5,20,2023-03-09,2023-03-23
+TXN-00046,Mark Aquino,Female,Accessories,Zara,XL,GCash,Trinoma,1,385.23,10,2023-01-08,2023-01-17
+TXN-00047,Christine Bautista,Male,Tops,Bench,XS,Credit Card,SM Mall of Asia,3,420.2,10,2023-07-03,2023-07-12
+TXN-00048,Rosa Mendoza,Female,Tops,Zara,L,Credit Card,Robinsons Galleria,5,632.57,0,2023-05-02,2023-05-10
+TXN-00049,Daniel Ong,Female,Dresses,H&M,L,Credit Card,SM Mall of Asia,4,2124.64,20,2023-10-29,2023-11-10
+TXN-00050,Sophia Chan,Male,Tops,Bench,L,Credit Card,BGC,5,736.8,0,2023-06-15,2023-06-25
+TXN-00051,Ana Reyes,Female,Dresses,Uniqlo,XL,Cash,Robinsons Galleria,5,1487.43,0,2023-01-09,2023-01-14
+TXN-00052,Patricia Cruz,Female,Footwear,Uniqlo,XS,Credit Card,Ayala Makati,4,1469.42,10,2023-03-31,2023-04-08
+TXN-00053,Kevin Navarro,Female,Dresses,Bench,S,Credit Card,Ayala Makati,5,1239.75,0,2023-05-16,2023-05-30
+TXN-00054,Miguel Ramos,Female,Outerwear,Oxygen,XL,Credit Card,SM Cebu,3,4745.62,0,2023-01-27,2023-01-28
+TXN-00055,Camille Soriano,Female,Activewear,SM Department Store,M,GCash,Robinsons Galleria,2,1471.05,15,2023-03-06,2023-03-12
+TXN-00056,Sophia Chan,Female,Bottoms,Zara,L,Debit Card,Trinoma,5,1412.7,15,2023-08-04,2023-08-10
+TXN-00057,Adrian Flores,Male,Outerwear,Uniqlo,L,GCash,Abreeza Davao,3,1683.55,20,2023-09-27,2023-10-08
+TXN-00058,Isabella Tan,Male,Bottoms,Uniqlo,L,Cash,SM North EDSA,2,1592.69,10,2023-02-28,2023-03-02
+TXN-00059,Daniel Ong,Male,Footwear,Zara,XL,Cash,SM Cebu,2,1321.89,0,2023-02-02,2023-02-09
+TXN-00060,Adrian Flores,Male,Accessories,H&M,XXL,Debit Card,Abreeza Davao,5,502.56,0,2023-09-01,2023-09-11
+TXN-00061,Juan dela Cruz,Male,Dresses,Bench,L,Credit Card,Ayala Makati,3,2973.86,50,2023-08-18,2023-08-23
+TXN-00062,Bryan Lim,Male,Activewear,H&M,M,Cash,Robinsons Galleria,5,1459.0,10,2023-07-05,2023-07-18
+TXN-00063,Adrian Flores,Female,Outerwear,SM Department Store,XL,GCash,SM Cebu,4,3226.8,20,2023-09-20,2023-10-02
+TXN-00064,Kevin Navarro,Male,Bottoms,Uniqlo,XS,GCash,Robinsons Galleria,2,1525.92,0,2023-10-31,2023-11-14
+TXN-00065,Ana Reyes,Male,Bottoms,Bench,S,GCash,Ayala Makati,5,1763.28,10,2023-02-25,2023-03-09
+TXN-00066,Jose Garcia,Female,Accessories,SM Department Store,XL,Credit Card,SM Cebu,2,819.8,0,2023-08-20,2023-08-31
+TXN-00067,Mark Aquino,Male,Tops,Penshoppe,M,Cash,Ayala Makati,3,573.86,10,2023-09-15,2023-09-16
+TXN-00068,Bryan Lim,Female,Tops,Penshoppe,S,Debit Card,SM Mall of Asia,1,337.52,30,2023-04-24,2023-05-04
+TXN-00069,Carlo Villanueva,Male,Bottoms,Bench,S,Credit Card,Ayala Makati,5,972.18,50,2023-11-11,2023-11-19
+TXN-00070,Kevin Navarro,Female,Bottoms,Penshoppe,XL,GCash,Trinoma,5,900.61,10,2023-01-23,2023-01-28
+TXN-00071,Juan dela Cruz,Female,Bottoms,Zara,M,GCash,Trinoma,2,815.47,10,2023-12-04,2023-12-15
+TXN-00072,Camille Soriano,Male,Tops,H&M,L,GCash,Robinsons Galleria,3,1430.49,30,2023-09-24,2023-10-07
+TXN-00073,Sophia Chan,Male,Tops,Penshoppe,S,Credit Card,SM North EDSA,4,1350.64,15,2023-06-04,2023-06-17
+TXN-00074,Angela Torres,Female,Tops,Oxygen,L,Credit Card,Ayala Makati,3,676.61,0,2023-08-23,2023-09-02
+TXN-00075,Daniel Ong,Female,Activewear,Oxygen,L,GCash,Abreeza Davao,5,1482.16,10,2023-11-26,2023-12-06
+TXN-00076,Jose Garcia,Female,Bottoms,Oxygen,M,Maya,Trinoma,4,1092.45,0,2023-01-16,2023-01-20
+TXN-00077,Maria Santos,Female,Bottoms,Penshoppe,M,Debit Card,BGC,3,1870.82,10,2023-02-01,2023-02-13
+TXN-00078,Jose Garcia,Male,Accessories,Uniqlo,S,Cash,SM North EDSA,1,566.08,10,2023-09-03,2023-09-04
+TXN-00079,Christine Bautista,Male,Tops,Folded & Hung,XXL,Cash,SM Mall of Asia,2,616.86,10,2023-07-25,2023-08-04
+TXN-00080,Mark Aquino,Male,Dresses,SM Department Store,L,Debit Card,SM Cebu,3,1190.91,5,2023-08-07,2023-08-15
+TXN-00081,Isabella Tan,Female,Outerwear,Bench,XL,GCash,SM Cebu,3,3244.47,0,2023-12-18,2023-12-21
+TXN-00082,Isabella Tan,Female,Tops,Bench,M,Maya,Trinoma,1,614.29,10,2023-02-25,2023-03-06
+TXN-00083,Adrian Flores,Male,Bottoms,Uniqlo,L,Cash,SM North EDSA,5,1375.88,20,2023-09-09,2023-09-20
+TXN-00084,Camille Soriano,Male,Dresses,Oxygen,L,GCash,Trinoma,2,2753.77,15,2023-12-31,2024-01-12
+TXN-00085,Camille Soriano,Male,Dresses,H&M,L,GCash,SM Cebu,3,1557.56,5,2023-08-16,2023-08-26
+TXN-00086,Mark Aquino,Male,Footwear,Uniqlo,XXL,GCash,BGC,4,1500.83,30,2023-02-07,2023-02-20
+TXN-00087,Patricia Cruz,Female,Accessories,Bench,M,Credit Card,Ayala Makati,3,997.03,30,2023-02-11,2023-02-25
+TXN-00088,Bryan Lim,Female,Tops,Zara,S,Cash,SM North EDSA,2,910.43,0,2023-06-14,2023-06-21
+TXN-00089,Sophia Chan,Female,Activewear,SM Department Store,L,GCash,Robinsons Galleria,3,635.36,0,2023-11-08,2023-11-11
+TXN-00090,Patricia Cruz,Female,Tops,Uniqlo,L,Credit Card,Ayala Makati,1,355.54,20,2023-03-17,2023-03-31
+TXN-00091,Camille Soriano,Male,Dresses,SM Department Store,L,Credit Card,Ayala Makati,3,862.16,20,2023-02-03,2023-02-14
+TXN-00092,Isabella Tan,Female,Accessories,Folded & Hung,S,Debit Card,Ayala Makati,3,700.96,50,2023-03-06,2023-03-10
+TXN-00093,Rosa Mendoza,Female,Accessories,Penshoppe,M,Credit Card,Robinsons Galleria,4,832.66,25,2023-05-21,2023-05-22
+TXN-00094,Bryan Lim,Female,Footwear,H&M,M,Maya,BGC,1,2149.91,15,2023-11-16,2023-11-26
+TXN-00095,Maria Santos,Female,Tops,Penshoppe,M,Cash,SM Mall of Asia,1,375.23,10,2023-11-21,2023-12-03
+TXN-00096,Miguel Ramos,Female,Tops,SM Department Store,L,GCash,BGC,3,756.94,0,2023-10-27,2023-10-29
+TXN-00097,Jose Garcia,Female,Tops,H&M,L,Debit Card,BGC,4,1494.35,0,2023-10-08,2023-10-12
+TXN-00098,Ryan Pascual,Male,Tops,H&M,S,Cash,BGC,3,933.94,10,2023-12-31,2024-01-01
+TXN-00099,Daniel Ong,Male,Outerwear,SM Department Store,M,Cash,Abreeza Davao,3,4883.31,15,2023-06-16,2023-06-24
+TXN-00100,Ana Reyes,Male,Bottoms,Uniqlo,M,Credit Card,Trinoma,2,1790.17,10,2023-07-15,2023-07-21
+TXN-00101,Jose Garcia,Male,Tops,Oxygen,S,Cash,SM Cebu,2,312.78,20,2023-11-02,2023-11-09
+TXN-00102,Rosa Mendoza,Female,Activewear,H&M,L,GCash,Trinoma,4,1580.08,0,2023-09-29,2023-10-02
+TXN-00103,Bryan Lim,Male,Dresses,Bench,XL,Debit Card,SM North EDSA,5,2235.1,10,2023-05-31,2023-06-07
+TXN-00104,Ryan Pascual,Female,Dresses,Zara,M,Credit Card,BGC,2,1887.73,0,2023-08-21,2023-09-02
+TXN-00105,Angela Torres,Female,Activewear,SM Department Store,L,Credit Card,SM Mall of Asia,5,899.24,10,2023-09-16,2023-09-20
+TXN-00106,Patricia Cruz,Male,Tops,Penshoppe,XL,Credit Card,SM North EDSA,1,1068.15,20,2023-11-06,2023-11-13
+TXN-00107,Liza Corpus,Male,Bottoms,SM Department Store,XL,GCash,Trinoma,2,666.33,15,2023-08-09,2023-08-18
+TXN-00108,Isabella Tan,Female,Outerwear,Oxygen,S,Cash,SM Cebu,2,2738.06,50,2023-02-20,2023-03-05
+TXN-00109,Miguel Ramos,Male,Accessories,Penshoppe,XXL,GCash,Robinsons Galleria,4,561.98,0,2023-12-26,2024-01-05
+TXN-00110,Bryan Lim,Male,Tops,Folded & Hung,M,GCash,Trinoma,5,1443.58,10,2023-02-28,2023-03-08
+TXN-00111,Miguel Ramos,Male,Outerwear,Bench,M,GCash,Ayala Makati,2,4502.41,5,2023-12-02,2023-12-16
+TXN-00112,Jose Garcia,Male,Tops,Penshoppe,S,Cash,Trinoma,2,615.07,10,2023-11-30,2023-12-14
+TXN-00113,Patricia Cruz,Female,Tops,Penshoppe,M,GCash,Ayala Makati,4,899.7,25,2023-10-10,2023-10-22
+TXN-00114,Patricia Cruz,Female,Footwear,Oxygen,S,Cash,Robinsons Galleria,4,1370.69,15,2023-04-21,2023-05-03
+TXN-00115,Angela Torres,Female,Footwear,Zara,S,Cash,Trinoma,5,3719.41,25,2023-08-09,2023-08-10
+TXN-00116,Ana Reyes,Female,Footwear,Bench,M,Maya,SM Mall of Asia,1,3584.66,0,2023-08-20,2023-09-01
+TXN-00117,Ryan Pascual,Female,Tops,Uniqlo,XL,GCash,SM Mall of Asia,1,657.13,25,2023-04-27,2023-04-30
+TXN-00118,Juan dela Cruz,Male,Dresses,H&M,XL,Cash,SM North EDSA,3,2132.48,0,2023-07-31,2023-08-09
+TXN-00119,Jose Garcia,Female,Bottoms,Bench,M,Cash,Robinsons Galleria,2,1412.46,25,2023-06-23,2023-06-27
+TXN-00120,Maria Santos,Female,Tops,Oxygen,XL,Cash,BGC,5,482.41,5,2023-08-21,2023-08-30
+TXN-00121,Angela Torres,Female,Dresses,SM Department Store,XL,Credit Card,SM Mall of Asia,2,2429.03,5,2023-07-24,2023-07-30
+TXN-00122,Jose Garcia,Female,Activewear,H&M,L,Cash,Trinoma,5,1308.07,10,2023-08-01,2023-08-12
+TXN-00123,Carlo Villanueva,Male,Dresses,Folded & Hung,S,Cash,Robinsons Galleria,5,2467.7,30,2023-02-18,2023-02-26
+TXN-00124,Mark Aquino,Male,Outerwear,Uniqlo,L,Credit Card,SM Cebu,5,3120.41,0,2023-06-10,2023-06-19
+TXN-00125,Isabella Tan,Male,Accessories,Folded & Hung,XL,GCash,Ayala Makati,2,199.46,5,2023-08-07,2023-08-14
+TXN-00126,Carlo Villanueva,Male,Footwear,Zara,L,GCash,Trinoma,4,1836.3,25,2023-06-10,2023-06-16
+TXN-00127,Adrian Flores,Female,Tops,H&M,M,GCash,Ayala Makati,2,322.37,5,2023-12-07,2023-12-10
+TXN-00128,Carlo Villanueva,Female,Bottoms,Bench,M,Cash,Ayala Makati,5,1892.65,0,2023-05-11,2023-05-19
+TXN-00129,Angela Torres,Male,Bottoms,Oxygen,L,Debit Card,BGC,3,1817.08,10,2023-07-11,2023-07-20
+TXN-00130,Adrian Flores,Female,Bottoms,Uniqlo,M,Maya,Robinsons Galleria,1,1746.5,5,2023-03-20,2023-03-26
+TXN-00131,Daniel Ong,Male,Accessories,Bench,S,Maya,Robinsons Galleria,5,445.01,30,2023-12-18,2023-12-27
+TXN-00132,Patricia Cruz,Male,Footwear,Bench,M,Maya,SM North EDSA,3,984.36,20,2023-08-31,2023-09-06
+TXN-00133,Mark Aquino,Male,Tops,H&M,XL,Debit Card,Ayala Makati,4,1352.61,10,2023-02-04,2023-02-15
+TXN-00134,Sophia Chan,Male,Tops,H&M,XL,GCash,SM North EDSA,5,1435.34,50,2023-02-16,2023-03-01
+TXN-00135,Carlo Villanueva,Female,Accessories,Zara,S,Cash,BGC,3,267.52,10,2023-02-13,2023-02-27
+TXN-00136,Carlo Villanueva,Male,Tops,Oxygen,XXL,GCash,Ayala Makati,5,882.19,0,2023-02-17,2023-03-01
+TXN-00137,Daniel Ong,Female,Dresses,Bench,M,GCash,SM North EDSA,2,765.11,0,2023-08-10,2023-08-21
+TXN-00138,Sophia Chan,Female,Footwear,Zara,L,GCash,SM North EDSA,3,3232.93,10,2023-02-19,2023-03-02
+TXN-00139,Maria Santos,Male,Footwear,Penshoppe,L,GCash,SM Cebu,2,3249.67,0,2023-07-10,2023-07-23
+TXN-00140,Kevin Navarro,Female,Footwear,SM Department Store,XL,Cash,SM North EDSA,2,1209.85,30,2023-03-08,2023-03-20
+TXN-00141,Liza Corpus,Female,Outerwear,SM Department Store,XL,Credit Card,Robinsons Galleria,3,2900.13,20,2023-10-12,2023-10-17
+TXN-00142,Patricia Cruz,Male,Bottoms,H&M,M,Debit Card,SM North EDSA,1,1323.71,0,2023-01-31,2023-02-10
+TXN-00143,Camille Soriano,Female,Accessories,Zara,XL,GCash,Ayala Makati,3,411.05,10,2023-10-28,2023-11-05
+TXN-00144,Daniel Ong,Male,Footwear,Penshoppe,S,GCash,SM North EDSA,1,3590.79,20,2023-10-15,2023-10-19
+TXN-00145,Sophia Chan,Male,Bottoms,Uniqlo,L,Credit Card,SM Mall of Asia,5,1133.71,30,2023-10-15,2023-10-19
+TXN-00146,Maria Santos,Male,Dresses,SM Department Store,L,Credit Card,Abreeza Davao,5,1107.32,25,2023-06-18,2023-06-23
+TXN-00147,Liza Corpus,Female,Outerwear,Uniqlo,L,Maya,Ayala Makati,3,3156.18,10,2023-12-10,2023-12-19
+TXN-00148,Liza Corpus,Female,Accessories,Uniqlo,M,GCash,SM Mall of Asia,5,782.94,20,2023-03-04,2023-03-09
+TXN-00149,Christine Bautista,Male,Dresses,Uniqlo,XL,Maya,BGC,4,1081.76,10,2023-07-30,2023-08-03
+TXN-00150,Ana Reyes,Male,Dresses,SM Department Store,S,Credit Card,Ayala Makati,2,1347.12,10,2023-07-01,2023-07-06
+TXN-00151,Camille Soriano,Female,Accessories,Penshoppe,S,GCash,Robinsons Galleria,2,995.12,0,2023-12-07,2023-12-20
+TXN-00152,Jose Garcia,Male,Outerwear,Bench,L,Cash,Abreeza Davao,1,3598.51,0,2023-08-05,2023-08-10
+TXN-00153,Adrian Flores,Male,Accessories,Zara,M,GCash,Abreeza Davao,5,549.48,10,2023-01-27,2023-02-08
+TXN-00154,Carlo Villanueva,Female,Accessories,SM Department Store,XL,Credit Card,Robinsons Galleria,1,613.06,0,2023-05-28,2023-06-01
+TXN-00155,Bryan Lim,Female,Accessories,Bench,M,Credit Card,Abreeza Davao,2,295.8,0,2023-11-04,2023-11-16
+TXN-00156,Angela Torres,Male,Outerwear,Penshoppe,S,GCash,Robinsons Galleria,2,1897.79,20,2023-06-09,2023-06-21
+TXN-00157,Liza Corpus,Female,Tops,Bench,XL,Debit Card,SM Mall of Asia,5,704.7,0,2023-06-30,2023-07-08
+TXN-00158,Patricia Cruz,Female,Dresses,Penshoppe,M,Cash,BGC,4,2010.94,10,2023-02-23,2023-03-01
+TXN-00159,Jose Garcia,Male,Dresses,Uniqlo,S,Maya,SM Cebu,4,1151.28,10,2023-10-23,2023-10-31
+TXN-00160,Christine Bautista,Female,Tops,Zara,L,Credit Card,Ayala Makati,5,563.26,50,2023-09-17,2023-09-23
+TXN-00161,Miguel Ramos,Male,Outerwear,Zara,M,Credit Card,Robinsons Galleria,5,1282.97,10,2023-04-19,2023-04-28
+TXN-00162,Isabella Tan,Female,Tops,H&M,L,Cash,Ayala Makati,1,1056.32,0,2023-03-21,2023-04-03
+TXN-00163,Angela Torres,Female,Bottoms,Uniqlo,M,Credit Card,BGC,5,842.41,10,2023-12-03,2023-12-15
+TXN-00164,Kevin Navarro,Female,Accessories,SM Department Store,XL,GCash,SM Mall of Asia,4,923.34,20,2023-09-04,2023-09-09
+TXN-00165,Sophia Chan,Male,Tops,Uniqlo,XL,Cash,SM Cebu,5,1330.56,50,2023-04-25,2023-04-30
+TXN-00166,Kevin Navarro,Female,Outerwear,Folded & Hung,L,Credit Card,BGC,1,1282.43,10,2023-02-25,2023-02-27
+TXN-00167,Sophia Chan,Male,Outerwear,H&M,S,Debit Card,SM Mall of Asia,1,1951.02,5,2023-06-29,2023-07-09
+TXN-00168,Camille Soriano,Male,Footwear,Bench,XL,Cash,Abreeza Davao,1,2939.73,30,2023-10-12,2023-10-23
+TXN-00169,Jose Garcia,Male,Tops,Zara,L,Maya,Ayala Makati,1,556.08,0,2023-07-08,2023-07-17
+TXN-00170,Bryan Lim,Female,Bottoms,Penshoppe,L,Credit Card,Trinoma,3,697.47,15,2023-02-28,2023-03-07
+TXN-00171,Bryan Lim,Female,Accessories,Zara,M,GCash,SM Cebu,5,947.41,10,2023-05-23,2023-05-30
+TXN-00172,Patricia Cruz,Male,Activewear,Bench,XL,Credit Card,Abreeza Davao,2,1355.56,0,2023-10-21,2023-11-04
+TXN-00173,Kevin Navarro,Female,Accessories,Bench,L,Cash,BGC,5,577.14,5,2023-04-26,2023-05-02
+TXN-00174,Carlo Villanueva,Male,Bottoms,SM Department Store,S,Cash,SM Cebu,3,1675.93,0,2023-08-08,2023-08-21
+TXN-00175,Ryan Pascual,Female,Accessories,Penshoppe,M,Cash,Abreeza Davao,1,845.0,15,2023-10-15,2023-10-28
+TXN-00176,Kevin Navarro,Male,Footwear,SM Department Store,XL,Cash,SM Mall of Asia,3,1408.31,30,2023-11-15,2023-11-18
+TXN-00177,Camille Soriano,Female,Outerwear,Penshoppe,XS,GCash,Robinsons Galleria,4,1386.72,0,2023-11-11,2023-11-16
+TXN-00178,Ana Reyes,Male,Tops,H&M,XXL,Maya,Ayala Makati,4,816.26,20,2023-12-12,2023-12-13
+TXN-00179,Rosa Mendoza,Female,Outerwear,Zara,L,Maya,SM North EDSA,5,2693.31,0,2023-11-26,2023-12-01
+TXN-00180,Angela Torres,Male,Footwear,H&M,L,GCash,SM North EDSA,5,2293.48,10,2023-10-13,2023-10-25
+TXN-00181,Jose Garcia,Male,Activewear,Penshoppe,M,Cash,SM Mall of Asia,2,1592.61,0,2023-01-14,2023-01-16
+TXN-00182,Mark Aquino,Male,Bottoms,Penshoppe,S,Credit Card,BGC,2,1509.05,30,2023-11-08,2023-11-14
+TXN-00183,Ryan Pascual,Female,Accessories,Bench,XL,Credit Card,Ayala Makati,4,986.33,20,2023-12-03,2023-12-11
+TXN-00184,Jose Garcia,Female,Dresses,Penshoppe,M,Cash,BGC,1,835.2,15,2023-12-22,2024-01-02
+TXN-00185,Carlo Villanueva,Male,Tops,Zara,L,GCash,Ayala Makati,3,782.15,20,2023-05-17,2023-05-22
+TXN-00186,Bryan Lim,Female,Dresses,Oxygen,M,GCash,SM Mall of Asia,2,1413.33,15,2023-01-15,2023-01-27
+TXN-00187,Rosa Mendoza,Female,Accessories,Oxygen,S,Credit Card,Ayala Makati,2,888.34,50,2023-04-03,2023-04-11
+TXN-00188,Isabella Tan,Female,Tops,Zara,XS,Credit Card,Robinsons Galleria,1,597.39,20,2023-05-20,2023-05-24
+TXN-00189,Sophia Chan,Female,Bottoms,SM Department Store,M,Maya,BGC,1,784.31,30,2023-12-26,2023-12-30
+TXN-00190,Daniel Ong,Male,Accessories,Zara,XXL,Maya,SM Mall of Asia,5,557.89,10,2023-06-08,2023-06-22
+TXN-00191,Kevin Navarro,Male,Tops,Penshoppe,M,Credit Card,Robinsons Galleria,3,805.26,0,2023-06-23,2023-07-02
+TXN-00192,Rosa Mendoza,Female,Footwear,Oxygen,M,Debit Card,Ayala Makati,1,1690.34,10,2023-06-29,2023-07-04
+TXN-00193,Camille Soriano,Female,Bottoms,Zara,M,Debit Card,SM Mall of Asia,2,873.71,0,2023-01-04,2023-01-13
+TXN-00194,Sophia Chan,Female,Accessories,H&M,M,Credit Card,Ayala Makati,2,937.61,10,2023-04-03,2023-04-15
+TXN-00195,Daniel Ong,Male,Tops,Bench,M,Credit Card,BGC,4,830.76,10,2023-03-15,2023-03-20
+TXN-00196,Carlo Villanueva,Male,Dresses,Uniqlo,XL,GCash,SM Mall of Asia,1,2666.24,15,2023-10-17,2023-10-20
+TXN-00197,Miguel Ramos,Female,Activewear,Uniqlo,M,Debit Card,Ayala Makati,5,1324.49,0,2023-12-03,2023-12-05
+TXN-00198,Adrian Flores,Female,Activewear,SM Department Store,M,Maya,BGC,3,574.88,0,2023-07-25,2023-08-04
+TXN-00199,Carlo Villanueva,Female,Accessories,H&M,S,Cash,Robinsons Galleria,5,998.43,10,2023-02-05,2023-02-17
+TXN-00200,Adrian Flores,Female,Tops,Uniqlo,XXL,Credit Card,Trinoma,2,1302.23,50,2023-03-14,2023-03-24
+TXN-00201,Carlo Villanueva,Female,Outerwear,Folded & Hung,S,GCash,Robinsons Galleria,5,4874.99,5,2023-11-21,2023-11-25
+TXN-00202,Miguel Ramos,Male,Tops,Bench,S,GCash,Ayala Makati,2,1410.64,10,2023-01-16,2023-01-20
+TXN-00203,Ryan Pascual,Male,Tops,Uniqlo,L,Cash,SM Mall of Asia,2,1317.43,20,2023-02-16,2023-02-17
+TXN-00204,Rosa Mendoza,Female,Bottoms,Bench,L,Maya,SM North EDSA,2,748.47,15,2023-09-29,2023-10-10
+TXN-00205,Carlo Villanueva,Female,Footwear,Zara,M,GCash,Robinsons Galleria,2,2353.05,0,2023-04-21,2023-04-30
+TXN-00206,Angela Torres,Male,Outerwear,Oxygen,M,Maya,Robinsons Galleria,2,1853.99,10,2023-07-12,2023-07-16
+TXN-00207,Patricia Cruz,Male,Accessories,Penshoppe,L,Maya,BGC,4,519.83,0,2023-08-03,2023-08-14
+TXN-00208,Kevin Navarro,Female,Bottoms,SM Department Store,S,GCash,Abreeza Davao,5,586.95,50,2023-08-21,2023-08-25
+TXN-00209,Juan dela Cruz,Male,Bottoms,Penshoppe,XL,Credit Card,SM North EDSA,4,1067.46,0,2023-06-24,2023-06-25
+TXN-00210,Bryan Lim,Male,Activewear,Oxygen,L,GCash,Ayala Makati,4,1976.96,5,2023-03-22,2023-03-24
+TXN-00211,Maria Santos,Female,Bottoms,Zara,M,Cash,Trinoma,1,896.8,0,2023-07-09,2023-07-16
+TXN-00212,Miguel Ramos,Female,Footwear,SM Department Store,M,GCash,SM Mall of Asia,1,3308.03,0,2023-06-09,2023-06-15
+TXN-00213,Rosa Mendoza,Female,Tops,Bench,M,Cash,Abreeza Davao,1,845.01,20,2023-06-16,2023-06-28
+TXN-00214,Liza Corpus,Male,Outerwear,Folded & Hung,L,GCash,Ayala Makati,3,2691.03,0,2023-10-18,2023-10-26
+TXN-00215,Sophia Chan,Female,Accessories,Zara,M,Cash,SM Cebu,1,964.85,0,2023-11-02,2023-11-04
+TXN-00216,Adrian Flores,Male,Tops,Penshoppe,M,Cash,Trinoma,5,1493.51,10,2023-02-13,2023-02-24
+TXN-00217,Isabella Tan,Male,Tops,SM Department Store,L,Cash,Robinsons Galleria,4,965.92,0,2023-01-27,2023-02-09
+TXN-00218,Miguel Ramos,Female,Accessories,Penshoppe,XXL,Cash,SM Cebu,5,773.73,0,2023-03-21,2023-03-24
+TXN-00219,Daniel Ong,Female,Accessories,Oxygen,M,GCash,Robinsons Galleria,1,322.84,20,2023-03-22,2023-03-23
+TXN-00220,Miguel Ramos,Female,Bottoms,Bench,XL,GCash,Robinsons Galleria,3,944.06,20,2023-11-13,2023-11-22
+TXN-00221,Daniel Ong,Female,Activewear,Zara,M,GCash,SM Cebu,3,1952.06,30,2023-01-26,2023-01-29
+TXN-00222,Patricia Cruz,Female,Tops,H&M,S,Cash,Trinoma,4,994.02,25,2023-12-12,2023-12-19
+TXN-00223,Miguel Ramos,Male,Bottoms,Bench,S,Cash,BGC,5,1312.29,15,2023-02-11,2023-02-22
+TXN-00224,Carlo Villanueva,Male,Dresses,Penshoppe,M,Cash,SM Cebu,2,2394.14,0,2023-05-20,2023-05-28
+TXN-00225,Ana Reyes,Male,Bottoms,Bench,S,Cash,Ayala Makati,5,584.75,20,2023-08-15,2023-08-23
+TXN-00226,Camille Soriano,Male,Accessories,Uniqlo,XS,Maya,Abreeza Davao,1,666.34,20,2023-12-05,2023-12-16
+TXN-00227,Maria Santos,Female,Bottoms,Penshoppe,XL,Cash,Abreeza Davao,2,1253.28,20,2023-08-06,2023-08-10
+TXN-00228,Mark Aquino,Male,Bottoms,H&M,XL,Credit Card,SM Cebu,3,1778.08,10,2023-09-06,2023-09-19
+TXN-00229,Ryan Pascual,Female,Activewear,Penshoppe,L,Cash,Ayala Makati,4,735.15,0,2023-11-07,2023-11-12
+TXN-00230,Juan dela Cruz,Female,Bottoms,Penshoppe,S,Cash,BGC,4,1940.17,20,2023-08-15,2023-08-21
+TXN-00231,Christine Bautista,Female,Dresses,Zara,S,GCash,Abreeza Davao,3,791.27,20,2023-08-01,2023-08-06
+TXN-00232,Mark Aquino,Female,Tops,Bench,S,GCash,Ayala Makati,1,521.99,50,2023-05-20,2023-05-31
+TXN-00233,Adrian Flores,Female,Tops,Oxygen,L,Cash,BGC,3,1013.04,0,2023-04-21,2023-04-22
+TXN-00234,Ryan Pascual,Female,Tops,SM Department Store,XL,Cash,Ayala Makati,1,1109.26,0,2023-09-20,2023-10-03
+TXN-00235,Carlo Villanueva,Male,Accessories,Zara,M,Credit Card,Robinsons Galleria,2,387.16,0,2023-02-28,2023-03-02
+TXN-00236,Patricia Cruz,Female,Bottoms,H&M,S,Cash,Abreeza Davao,3,678.83,20,2023-06-26,2023-07-07
+TXN-00237,Camille Soriano,Male,Dresses,Oxygen,M,Cash,BGC,1,2735.69,0,2023-08-09,2023-08-19
+TXN-00238,Miguel Ramos,Male,Footwear,Penshoppe,M,Debit Card,Abreeza Davao,2,1586.89,0,2023-02-26,2023-03-02
+TXN-00239,Adrian Flores,Female,Activewear,Bench,M,GCash,Robinsons Galleria,3,1390.78,50,2023-05-26,2023-06-04
+TXN-00240,Isabella Tan,Male,Tops,Penshoppe,L,GCash,SM Cebu,4,1042.26,0,2023-12-14,2023-12-26
+TXN-00241,Jose Garcia,Female,Dresses,SM Department Store,L,Credit Card,Robinsons Galleria,3,1605.14,20,2023-12-14,2023-12-26
+TXN-00242,Camille Soriano,Female,Outerwear,Bench,S,Credit Card,Abreeza Davao,5,3333.69,5,2023-10-31,2023-11-14
+TXN-00243,Jose Garcia,Female,Outerwear,H&M,XS,GCash,Abreeza Davao,3,3090.13,20,2023-09-07,2023-09-08
+TXN-00244,Christine Bautista,Male,Outerwear,Folded & Hung,XXL,GCash,Trinoma,5,4737.83,10,2023-09-27,2023-09-30
+TXN-00245,Adrian Flores,Male,Outerwear,SM Department Store,S,GCash,BGC,2,1816.04,30,2023-12-08,2023-12-15
+TXN-00246,Bryan Lim,Female,Accessories,H&M,S,Cash,SM Cebu,3,771.95,30,2023-06-07,2023-06-21
+TXN-00247,Adrian Flores,Male,Tops,Bench,S,GCash,Robinsons Galleria,2,585.42,0,2023-01-24,2023-01-27
+TXN-00248,Juan dela Cruz,Female,Tops,SM Department Store,XS,Credit Card,BGC,2,773.94,0,2023-04-23,2023-04-24
+TXN-00249,Patricia Cruz,Female,Dresses,H&M,M,Maya,SM Mall of Asia,1,2211.06,0,2023-07-22,2023-08-05
+TXN-00250,Adrian Flores,Female,Accessories,Bench,XL,GCash,BGC,2,439.0,15,2023-11-03,2023-11-10
+TXN-00251,Liza Corpus,Male,Outerwear,Bench,M,GCash,SM Mall of Asia,2,2263.71,25,2023-01-29,2023-02-11
+TXN-00252,Daniel Ong,Male,Footwear,Oxygen,M,Cash,SM Cebu,3,3204.97,10,2023-01-04,2023-01-12
+TXN-00253,Jose Garcia,Female,Tops,Zara,L,GCash,Robinsons Galleria,3,386.05,15,2023-04-15,2023-04-18
+TXN-00254,Mark Aquino,Male,Tops,SM Department Store,M,Cash,Robinsons Galleria,4,848.94,0,2023-06-04,2023-06-16
+TXN-00255,Ryan Pascual,Male,Accessories,Oxygen,XL,Credit Card,Ayala Makati,1,997.76,20,2023-04-19,2023-05-03
+TXN-00256,Juan dela Cruz,Female,Bottoms,H&M,XL,Cash,Abreeza Davao,2,1993.14,50,2023-03-12,2023-03-17
+TXN-00257,Patricia Cruz,Female,Tops,H&M,XS,GCash,SM North EDSA,1,386.91,0,2023-05-11,2023-05-12
+TXN-00258,Christine Bautista,Female,Footwear,Uniqlo,L,Cash,Trinoma,5,1481.09,10,2023-05-29,2023-05-30
+TXN-00259,Bryan Lim,Female,Tops,Penshoppe,M,Credit Card,BGC,2,617.24,0,2023-06-17,2023-06-22
+TXN-00260,Ana Reyes,Male,Footwear,Uniqlo,XXL,Maya,SM Cebu,1,3785.43,10,2023-03-03,2023-03-13
+TXN-00261,Patricia Cruz,Female,Bottoms,SM Department Store,M,Cash,SM North EDSA,4,1820.3,10,2023-01-04,2023-01-14
+TXN-00262,Jose Garcia,Female,Outerwear,H&M,XXL,GCash,BGC,4,4516.08,0,2023-09-12,2023-09-14
+TXN-00263,Mark Aquino,Male,Bottoms,Oxygen,L,Credit Card,SM North EDSA,2,1053.29,10,2023-08-09,2023-08-15
+TXN-00264,Liza Corpus,Female,Footwear,Uniqlo,S,Cash,SM Cebu,5,1303.79,5,2023-03-31,2023-04-05
+TXN-00265,Camille Soriano,Female,Tops,H&M,M,Maya,Robinsons Galleria,4,1299.49,10,2023-03-08,2023-03-16
+TXN-00266,Bryan Lim,Female,Tops,H&M,XXL,Cash,SM Cebu,4,1143.25,10,2023-07-14,2023-07-25
+TXN-00267,Kevin Navarro,Female,Bottoms,H&M,XL,Credit Card,BGC,5,1416.52,0,2023-09-30,2023-10-09
+TXN-00268,Daniel Ong,Female,Footwear,Zara,S,GCash,SM North EDSA,1,3958.15,20,2023-12-27,2024-01-05
+TXN-00269,Carlo Villanueva,Male,Accessories,Penshoppe,L,GCash,Abreeza Davao,4,722.18,20,2023-04-28,2023-05-06
+TXN-00270,Kevin Navarro,Male,Bottoms,H&M,M,GCash,Trinoma,3,510.73,5,2023-09-14,2023-09-17
+TXN-00271,Rosa Mendoza,Female,Accessories,Bench,XS,Credit Card,Trinoma,4,852.68,0,2023-10-14,2023-10-28
+TXN-00272,Liza Corpus,Female,Dresses,Uniqlo,M,Cash,Abreeza Davao,1,1317.51,20,2023-12-09,2023-12-18
+TXN-00273,Liza Corpus,Female,Outerwear,Uniqlo,S,GCash,Abreeza Davao,1,3652.55,50,2023-07-01,2023-07-09
+TXN-00274,Juan dela Cruz,Female,Tops,Zara,XL,GCash,Robinsons Galleria,2,1425.72,0,2023-02-06,2023-02-11
+TXN-00275,Camille Soriano,Female,Footwear,Folded & Hung,M,Maya,BGC,3,1228.73,5,2023-07-23,2023-07-27
+TXN-00276,Bryan Lim,Female,Tops,H&M,XL,Maya,SM Mall of Asia,1,437.51,0,2023-01-22,2023-02-04
+TXN-00277,Adrian Flores,Female,Tops,Zara,XS,Maya,SM Cebu,5,427.44,10,2023-08-12,2023-08-14
+TXN-00278,Christine Bautista,Female,Activewear,H&M,M,Credit Card,Trinoma,3,1328.84,0,2023-01-10,2023-01-16
+TXN-00279,Kevin Navarro,Female,Tops,H&M,S,Credit Card,Abreeza Davao,3,625.82,5,2023-08-24,2023-08-27
+TXN-00280,Adrian Flores,Female,Footwear,Bench,S,Maya,SM Cebu,5,2734.46,15,2023-02-09,2023-02-21
+TXN-00281,Carlo Villanueva,Female,Accessories,Penshoppe,S,Credit Card,Trinoma,4,773.09,10,2023-06-10,2023-06-18
+TXN-00282,Angela Torres,Male,Accessories,Uniqlo,S,Cash,Abreeza Davao,5,361.88,5,2023-10-22,2023-11-02
+TXN-00283,Ryan Pascual,Male,Footwear,Uniqlo,L,Maya,BGC,5,2828.56,10,2023-08-08,2023-08-13
+TXN-00284,Ryan Pascual,Male,Tops,Bench,M,Maya,Trinoma,4,615.78,10,2023-10-21,2023-11-02
+TXN-00285,Camille Soriano,Female,Bottoms,Bench,M,Credit Card,Robinsons Galleria,4,1231.8,0,2023-07-27,2023-07-30
+TXN-00286,Christine Bautista,Male,Footwear,Penshoppe,M,Cash,SM Mall of Asia,4,3696.08,0,2023-12-30,2023-12-31
+TXN-00287,Isabella Tan,Female,Tops,Folded & Hung,XL,Credit Card,SM Mall of Asia,4,1314.32,25,2023-11-24,2023-12-06
+TXN-00288,Jose Garcia,Female,Bottoms,Penshoppe,XL,Maya,Abreeza Davao,4,637.45,0,2023-08-02,2023-08-08
+TXN-00289,Rosa Mendoza,Male,Tops,Uniqlo,M,Debit Card,Trinoma,5,807.29,20,2023-05-29,2023-06-11
+TXN-00290,Daniel Ong,Female,Tops,Penshoppe,M,Cash,Robinsons Galleria,2,631.02,30,2023-02-28,2023-03-05
+TXN-00291,Juan dela Cruz,Male,Bottoms,H&M,S,Cash,Ayala Makati,2,504.32,0,2023-07-27,2023-08-06
+TXN-00292,Christine Bautista,Male,Tops,Penshoppe,XXL,Maya,SM Cebu,1,1224.34,5,2023-01-11,2023-01-22
+TXN-00293,Rosa Mendoza,Female,Footwear,Penshoppe,S,Credit Card,SM Cebu,2,2837.76,10,2023-06-16,2023-06-29
+TXN-00294,Rosa Mendoza,Male,Accessories,H&M,M,GCash,SM North EDSA,2,408.56,25,2023-03-29,2023-04-02
+TXN-00295,Mark Aquino,Male,Outerwear,Bench,M,Debit Card,Robinsons Galleria,5,3963.92,30,2023-11-13,2023-11-16
+TXN-00296,Rosa Mendoza,Female,Tops,Bench,M,Cash,Trinoma,4,961.02,20,2023-08-24,2023-09-03
+TXN-00297,Angela Torres,Female,Tops,Penshoppe,S,GCash,BGC,4,812.22,0,2023-12-20,2024-01-03
+TXN-00298,Mark Aquino,Male,Tops,Bench,L,Cash,BGC,5,310.6,15,2023-07-05,2023-07-16
+TXN-00299,Sophia Chan,Female,Accessories,Bench,S,Credit Card,SM North EDSA,2,259.2,10,2023-02-15,2023-02-22
+TXN-00300,Miguel Ramos,Male,Accessories,Penshoppe,L,Maya,Abreeza Davao,5,905.49,10,2023-08-12,2023-08-26
+TXN-00301,Rosa Mendoza,Male,Tops,SM Department Store,S,Credit Card,Trinoma,1,1383.71,0,2023-02-24,2023-03-03
+TXN-00302,Camille Soriano,Female,Dresses,H&M,S,Debit Card,SM North EDSA,4,1908.42,0,2023-05-05,2023-05-14
+TXN-00303,Christine Bautista,Female,Tops,H&M,XL,GCash,SM Mall of Asia,3,1300.51,20,2023-08-12,2023-08-18
+TXN-00304,Daniel Ong,Female,Footwear,Penshoppe,S,Credit Card,SM Cebu,1,2663.03,10,2023-10-29,2023-10-31
+TXN-00305,Sophia Chan,Female,Accessories,Oxygen,XL,Cash,Trinoma,1,317.48,5,2023-07-25,2023-08-01
+TXN-00306,Patricia Cruz,Female,Dresses,Uniqlo,M,Credit Card,SM North EDSA,5,904.87,5,2023-09-26,2023-10-07
+TXN-00307,Ana Reyes,Female,Accessories,Bench,S,Credit Card,SM Mall of Asia,2,445.61,25,2023-02-10,2023-02-12
+TXN-00308,Ana Reyes,Male,Outerwear,H&M,XXL,Cash,Robinsons Galleria,4,4594.93,20,2023-07-22,2023-07-25
+TXN-00309,Sophia Chan,Female,Bottoms,Bench,S,Credit Card,SM North EDSA,3,1693.18,0,2023-06-08,2023-06-11
+TXN-00310,Isabella Tan,Male,Outerwear,Penshoppe,XL,Credit Card,Abreeza Davao,1,4441.81,0,2023-06-23,2023-07-01
+TXN-00311,Christine Bautista,Male,Tops,H&M,S,GCash,Abreeza Davao,3,1377.71,0,2023-04-24,2023-04-30
+TXN-00312,Bryan Lim,Male,Dresses,Oxygen,XL,GCash,Abreeza Davao,2,1103.18,30,2023-06-20,2023-06-24
+TXN-00313,Patricia Cruz,Male,Footwear,Uniqlo,XS,GCash,Trinoma,2,1597.5,10,2023-03-28,2023-03-29
+TXN-00314,Miguel Ramos,Female,Outerwear,Zara,M,Cash,BGC,3,1410.17,10,2023-02-09,2023-02-14
+TXN-00315,Angela Torres,Female,Footwear,Folded & Hung,L,Cash,BGC,4,3295.37,10,2023-09-19,2023-09-26
+TXN-00316,Camille Soriano,Female,Accessories,Bench,XL,GCash,SM Cebu,2,906.31,5,2023-11-21,2023-11-25
+TXN-00317,Maria Santos,Male,Footwear,Penshoppe,XL,Credit Card,SM North EDSA,3,2099.41,20,2023-02-28,2023-03-08
+TXN-00318,Ana Reyes,Male,Accessories,Uniqlo,XL,Cash,Robinsons Galleria,1,695.53,10,2023-09-29,2023-10-12
+TXN-00319,Patricia Cruz,Male,Tops,Uniqlo,XL,Maya,SM North EDSA,3,484.46,0,2023-09-19,2023-09-24
+TXN-00320,Bryan Lim,Male,Tops,Uniqlo,S,Maya,SM Cebu,3,1414.86,0,2023-04-10,2023-04-16
+TXN-00321,Ana Reyes,Female,Tops,Oxygen,M,GCash,SM Mall of Asia,5,1336.53,10,2023-06-28,2023-07-03
+TXN-00322,Adrian Flores,Female,Tops,Zara,M,Cash,SM Cebu,2,1470.45,30,2023-06-29,2023-07-09
+TXN-00323,Sophia Chan,Female,Dresses,H&M,M,Maya,Abreeza Davao,4,2544.85,5,2023-11-27,2023-12-09
+TXN-00324,Liza Corpus,Male,Tops,Penshoppe,M,GCash,Trinoma,4,1356.7,25,2023-03-17,2023-03-27
+TXN-00325,Daniel Ong,Female,Activewear,SM Department Store,M,Maya,SM Mall of Asia,5,536.18,20,2023-05-01,2023-05-02
+TXN-00326,Liza Corpus,Female,Bottoms,Folded & Hung,S,Maya,Trinoma,4,1603.85,0,2023-02-22,2023-02-27
+TXN-00327,Miguel Ramos,Female,Tops,SM Department Store,L,Maya,Abreeza Davao,3,697.62,0,2023-03-16,2023-03-27
+TXN-00328,Christine Bautista,Female,Outerwear,Bench,S,GCash,Ayala Makati,5,4722.26,0,2023-05-12,2023-05-18
+TXN-00329,Angela Torres,Male,Accessories,H&M,M,Cash,SM Cebu,1,840.79,20,2023-04-12,2023-04-24
+TXN-00330,Ryan Pascual,Male,Footwear,Bench,M,GCash,SM Cebu,2,3564.0,0,2023-03-30,2023-04-03
+TXN-00331,Angela Torres,Male,Footwear,Penshoppe,L,GCash,Robinsons Galleria,2,3393.4,5,2023-11-05,2023-11-06
+TXN-00332,Adrian Flores,Female,Accessories,Bench,L,GCash,SM North EDSA,2,412.44,10,2023-03-20,2023-03-31
+TXN-00333,Camille Soriano,Male,Tops,H&M,L,Cash,SM Mall of Asia,3,1243.85,20,2023-12-02,2023-12-04
+TXN-00334,Rosa Mendoza,Male,Activewear,Zara,S,Cash,BGC,1,661.14,0,2023-02-08,2023-02-16
+TXN-00335,Camille Soriano,Male,Activewear,Bench,M,Maya,Trinoma,5,1807.25,10,2023-04-01,2023-04-06
+TXN-00336,Miguel Ramos,Male,Accessories,Uniqlo,S,GCash,SM Mall of Asia,5,885.87,10,2023-11-18,2023-11-21
+TXN-00337,Angela Torres,Female,Tops,Uniqlo,M,Debit Card,Robinsons Galleria,2,565.92,10,2023-09-10,2023-09-17
+TXN-00338,Juan dela Cruz,Female,Accessories,Uniqlo,M,Maya,Robinsons Galleria,1,852.27,20,2023-08-26,2023-09-06
+TXN-00339,Juan dela Cruz,Female,Tops,Bench,XS,GCash,Trinoma,1,851.36,0,2023-10-16,2023-10-25
+TXN-00340,Jose Garcia,Male,Tops,Uniqlo,M,GCash,BGC,1,665.23,20,2023-10-24,2023-11-05
+TXN-00341,Patricia Cruz,Female,Bottoms,Zara,XXL,Maya,SM North EDSA,4,1692.02,15,2023-08-18,2023-08-31
+TXN-00342,Maria Santos,Female,Footwear,Bench,XXL,GCash,Trinoma,4,1527.31,10,2023-12-15,2023-12-20
+TXN-00343,Jose Garcia,Male,Dresses,Bench,M,GCash,Trinoma,2,655.79,15,2023-10-17,2023-10-29
+TXN-00344,Carlo Villanueva,Male,Accessories,Uniqlo,XS,Cash,Abreeza Davao,1,353.5,10,2023-11-26,2023-11-28
+TXN-00345,Patricia Cruz,Male,Accessories,Oxygen,S,Credit Card,BGC,1,461.61,0,2023-11-22,2023-12-03
+TXN-00346,Patricia Cruz,Female,Bottoms,Zara,M,GCash,SM North EDSA,5,1795.53,15,2023-11-16,2023-11-21
+TXN-00347,Maria Santos,Female,Bottoms,Zara,XL,Credit Card,SM Cebu,5,1949.33,10,2023-06-15,2023-06-21
+TXN-00348,Daniel Ong,Male,Bottoms,Uniqlo,S,Cash,Abreeza Davao,2,917.69,15,2023-11-18,2023-11-28
+TXN-00349,Liza Corpus,Male,Activewear,H&M,L,Credit Card,Ayala Makati,1,1461.22,5,2023-06-11,2023-06-15
+TXN-00350,Rosa Mendoza,Female,Tops,Bench,S,Cash,BGC,2,778.61,30,2023-03-19,2023-03-23
+TXN-00351,Ryan Pascual,Female,Dresses,H&M,XXL,Cash,SM North EDSA,5,2953.76,10,2023-08-14,2023-08-17
+TXN-00352,Carlo Villanueva,Female,Footwear,Oxygen,M,Credit Card,Robinsons Galleria,5,2514.89,0,2023-02-04,2023-02-12
+TXN-00353,Christine Bautista,Female,Bottoms,H&M,L,Debit Card,Abreeza Davao,4,1907.86,10,2023-08-29,2023-09-01
+TXN-00354,Ana Reyes,Male,Accessories,Oxygen,M,GCash,SM North EDSA,2,291.27,20,2023-08-15,2023-08-23
+TXN-00355,Bryan Lim,Male,Footwear,Zara,L,Cash,SM Mall of Asia,2,3904.28,20,2023-11-20,2023-12-02
+TXN-00356,Christine Bautista,Female,Dresses,Bench,S,Cash,Trinoma,1,1027.56,10,2023-06-05,2023-06-15
+TXN-00357,Ana Reyes,Male,Dresses,Oxygen,S,GCash,Ayala Makati,1,2909.08,25,2023-05-21,2023-05-27
+TXN-00358,Bryan Lim,Female,Bottoms,Bench,XL,Credit Card,SM Cebu,4,897.2,0,2023-10-30,2023-11-06
+TXN-00359,Carlo Villanueva,Female,Bottoms,H&M,XL,Maya,Trinoma,3,661.6,10,2023-01-29,2023-02-10
+TXN-00360,Juan dela Cruz,Female,Footwear,Bench,XL,GCash,SM Mall of Asia,3,2189.6,25,2023-06-30,2023-07-09
+TXN-00361,Sophia Chan,Male,Dresses,Bench,L,Maya,SM Mall of Asia,3,2347.51,25,2023-09-17,2023-09-25
+TXN-00362,Ryan Pascual,Female,Tops,Uniqlo,XL,Credit Card,Ayala Makati,2,675.41,15,2023-02-07,2023-02-20
+TXN-00363,Mark Aquino,Female,Accessories,Penshoppe,S,GCash,SM Cebu,2,683.97,25,2023-06-08,2023-06-17
+TXN-00364,Daniel Ong,Female,Accessories,Uniqlo,M,Credit Card,Robinsons Galleria,5,608.14,0,2023-08-25,2023-09-07
+TXN-00365,Ana Reyes,Female,Accessories,H&M,M,Debit Card,Abreeza Davao,2,507.16,25,2023-08-20,2023-08-31
+TXN-00366,Jose Garcia,Male,Tops,Bench,L,GCash,BGC,2,990.91,5,2023-01-20,2023-02-03
+TXN-00367,Maria Santos,Female,Accessories,Bench,M,Credit Card,SM Cebu,2,402.78,0,2023-01-30,2023-02-03
+TXN-00368,Liza Corpus,Female,Dresses,H&M,S,Credit Card,BGC,4,2300.08,0,2023-07-08,2023-07-21
+TXN-00369,Miguel Ramos,Male,Tops,Penshoppe,L,Cash,SM North EDSA,2,301.03,10,2023-05-27,2023-05-31
+TXN-00370,Ana Reyes,Male,Tops,Zara,XL,GCash,SM Mall of Asia,1,1409.69,0,2023-02-09,2023-02-20
+TXN-00371,Rosa Mendoza,Male,Activewear,Zara,M,Cash,SM North EDSA,1,1306.68,5,2023-11-27,2023-12-10
+TXN-00372,Camille Soriano,Male,Tops,SM Department Store,S,GCash,Robinsons Galleria,5,1162.32,0,2023-02-16,2023-02-26
+TXN-00373,Mark Aquino,Male,Dresses,Zara,S,Credit Card,SM North EDSA,4,2379.68,0,2023-11-11,2023-11-25
+TXN-00374,Isabella Tan,Female,Footwear,Uniqlo,S,GCash,SM Cebu,1,2945.01,10,2023-11-01,2023-11-14
+TXN-00375,Patricia Cruz,Male,Tops,Zara,M,Maya,SM North EDSA,4,736.07,10,2023-09-17,2023-09-19
+TXN-00376,Maria Santos,Male,Dresses,Penshoppe,L,Maya,Robinsons Galleria,4,766.94,5,2023-07-16,2023-07-25
+TXN-00377,Maria Santos,Female,Bottoms,Penshoppe,L,Maya,Robinsons Galleria,5,1495.36,20,2023-08-25,2023-09-02
+TXN-00378,Angela Torres,Male,Footwear,SM Department Store,L,Cash,Robinsons Galleria,4,1855.64,25,2023-10-25,2023-11-03
+TXN-00379,Jose Garcia,Female,Bottoms,Uniqlo,M,Cash,SM Cebu,2,969.87,20,2023-10-11,2023-10-23
+TXN-00380,Daniel Ong,Male,Footwear,SM Department Store,XL,GCash,Robinsons Galleria,4,3512.65,5,2023-01-22,2023-01-28
+TXN-00381,Rosa Mendoza,Male,Tops,SM Department Store,S,Credit Card,SM Mall of Asia,5,1162.71,20,2023-08-19,2023-08-21
+TXN-00382,Miguel Ramos,Female,Bottoms,SM Department Store,M,Credit Card,Trinoma,5,949.48,0,2023-10-20,2023-10-30
+TXN-00383,Ana Reyes,Female,Activewear,Oxygen,XL,Cash,Robinsons Galleria,5,962.93,0,2023-11-30,2023-12-02
+TXN-00384,Mark Aquino,Female,Bottoms,Uniqlo,S,Credit Card,SM North EDSA,1,1111.59,5,2023-04-07,2023-04-08
+TXN-00385,Sophia Chan,Female,Accessories,Penshoppe,S,Cash,Abreeza Davao,2,520.92,20,2023-06-14,2023-06-28
+TXN-00386,Ana Reyes,Female,Bottoms,H&M,XL,Maya,SM North EDSA,1,942.48,0,2023-11-06,2023-11-15
+TXN-00387,Jose Garcia,Male,Outerwear,Uniqlo,M,Cash,Abreeza Davao,3,1508.15,0,2023-09-01,2023-09-10
+TXN-00388,Jose Garcia,Male,Tops,H&M,L,GCash,SM North EDSA,2,803.54,0,2023-09-14,2023-09-18
+TXN-00389,Angela Torres,Female,Activewear,Zara,XS,Cash,SM Cebu,4,1909.55,25,2023-03-19,2023-03-29
+TXN-00390,Bryan Lim,Female,Footwear,Zara,L,GCash,SM North EDSA,5,2966.42,15,2023-02-01,2023-02-10
+TXN-00391,Ryan Pascual,Female,Tops,Uniqlo,M,Credit Card,SM Cebu,3,1382.37,0,2023-08-19,2023-08-22
+TXN-00392,Rosa Mendoza,Male,Tops,Bench,S,Maya,SM Cebu,2,1037.62,10,2023-02-22,2023-02-25
+TXN-00393,Sophia Chan,Male,Tops,Uniqlo,L,Maya,Robinsons Galleria,1,660.14,10,2023-06-25,2023-07-01
+TXN-00394,Rosa Mendoza,Female,Footwear,Bench,S,Credit Card,SM Mall of Asia,5,2552.4,15,2023-02-13,2023-02-27
+TXN-00395,Rosa Mendoza,Male,Bottoms,Oxygen,M,Debit Card,Abreeza Davao,1,499.61,0,2023-09-16,2023-09-25
+TXN-00396,Ana Reyes,Female,Outerwear,Penshoppe,S,Debit Card,Robinsons Galleria,2,2146.65,25,2023-11-27,2023-12-05
+TXN-00397,Isabella Tan,Female,Bottoms,Bench,S,Maya,Robinsons Galleria,2,1143.83,5,2023-03-30,2023-04-01
+TXN-00398,Camille Soriano,Male,Tops,Bench,M,Maya,Trinoma,3,994.98,15,2023-01-21,2023-02-01
+TXN-00399,Maria Santos,Female,Accessories,H&M,S,Cash,SM Cebu,4,722.76,0,2023-05-07,2023-05-11
+TXN-00400,Kevin Navarro,Female,Accessories,H&M,XL,GCash,SM Cebu,1,570.99,5,2023-12-29,2024-01-10
+TXN-00401,Carlo Villanueva,Male,Tops,Penshoppe,XS,Cash,Abreeza Davao,3,829.59,5,2023-08-13,2023-08-23
+TXN-00402,Patricia Cruz,Female,Tops,Bench,M,Cash,SM North EDSA,5,555.44,10,2023-08-13,2023-08-21
+TXN-00403,Bryan Lim,Female,Tops,Uniqlo,S,Debit Card,SM North EDSA,4,866.82,0,2023-09-26,2023-09-28
+TXN-00404,Liza Corpus,Female,Accessories,Penshoppe,M,Credit Card,BGC,3,919.94,20,2023-09-25,2023-10-04
+TXN-00405,Rosa Mendoza,Male,Accessories,Zara,XL,GCash,Robinsons Galleria,1,835.82,0,2023-11-09,2023-11-17
+TXN-00406,Daniel Ong,Female,Footwear,H&M,S,Maya,BGC,2,1342.01,15,2023-03-23,2023-04-05
+TXN-00407,Kevin Navarro,Male,Outerwear,Uniqlo,XXL,Maya,Ayala Makati,5,1338.18,20,2023-07-06,2023-07-07
+TXN-00408,Patricia Cruz,Male,Outerwear,Penshoppe,S,Debit Card,Ayala Makati,1,3060.81,10,2023-07-10,2023-07-18
+TXN-00409,Liza Corpus,Female,Footwear,Folded & Hung,L,Cash,BGC,4,2824.41,20,2023-05-25,2023-05-28
+TXN-00410,Ana Reyes,Male,Dresses,Uniqlo,M,Cash,SM North EDSA,4,1403.45,15,2023-07-18,2023-07-27
+TXN-00411,Jose Garcia,Male,Tops,Zara,XL,Credit Card,Ayala Makati,2,1281.11,5,2023-07-29,2023-08-05
+TXN-00412,Rosa Mendoza,Female,Tops,Bench,L,Cash,Trinoma,2,1200.37,20,2023-06-23,2023-07-01
+TXN-00413,Jose Garcia,Female,Bottoms,Uniqlo,M,Cash,SM North EDSA,5,1508.19,0,2023-12-14,2023-12-24
+TXN-00414,Camille Soriano,Female,Tops,Bench,S,Credit Card,SM Cebu,5,568.57,10,2023-11-03,2023-11-04
+TXN-00415,Sophia Chan,Female,Footwear,H&M,S,Maya,Robinsons Galleria,2,1436.22,20,2023-01-27,2023-02-05
+TXN-00416,Bryan Lim,Male,Dresses,Folded & Hung,XL,GCash,SM Mall of Asia,2,657.62,5,2023-11-20,2023-11-28
+TXN-00417,Daniel Ong,Male,Tops,Uniqlo,M,Credit Card,Robinsons Galleria,4,592.81,5,2023-11-28,2023-12-09
+TXN-00418,Angela Torres,Male,Tops,Bench,M,GCash,BGC,2,869.16,10,2023-06-21,2023-07-04
+TXN-00419,Rosa Mendoza,Female,Footwear,Bench,L,Cash,SM North EDSA,3,3518.16,20,2023-02-03,2023-02-08
+TXN-00420,Mark Aquino,Female,Dresses,Uniqlo,M,Cash,BGC,1,773.79,30,2023-06-18,2023-06-30
+TXN-00421,Christine Bautista,Female,Bottoms,Bench,XXL,Maya,Trinoma,2,1120.66,10,2023-02-18,2023-02-19
+TXN-00422,Ana Reyes,Female,Footwear,Bench,L,GCash,SM North EDSA,5,2814.25,15,2023-10-13,2023-10-20
+TXN-00423,Mark Aquino,Male,Tops,Zara,L,Maya,Robinsons Galleria,3,532.32,30,2023-12-14,2023-12-19
+TXN-00424,Adrian Flores,Female,Tops,Uniqlo,XL,Cash,Trinoma,5,1134.63,0,2023-07-17,2023-07-31
+TXN-00425,Kevin Navarro,Male,Activewear,Penshoppe,XS,Maya,Trinoma,3,1240.57,0,2023-05-26,2023-05-27
+TXN-00426,Kevin Navarro,Female,Activewear,Oxygen,M,GCash,Trinoma,2,864.98,20,2023-05-10,2023-05-22
+TXN-00427,Kevin Navarro,Male,Tops,Bench,M,GCash,Abreeza Davao,1,1086.27,20,2023-12-03,2023-12-07
+TXN-00428,Ryan Pascual,Female,Activewear,Folded & Hung,S,GCash,SM North EDSA,5,507.32,25,2023-11-05,2023-11-15
+TXN-00429,Maria Santos,Male,Accessories,Penshoppe,L,Maya,Ayala Makati,3,799.77,10,2023-03-18,2023-03-20
+TXN-00430,Ryan Pascual,Male,Dresses,Oxygen,XL,GCash,Ayala Makati,4,2447.11,0,2023-06-20,2023-06-21
+TXN-00431,Liza Corpus,Male,Footwear,H&M,M,GCash,SM North EDSA,2,1140.08,10,2023-02-11,2023-02-18
+TXN-00432,Isabella Tan,Female,Footwear,SM Department Store,M,Debit Card,SM North EDSA,1,2159.47,0,2023-10-26,2023-11-01
+TXN-00433,Kevin Navarro,Female,Footwear,Folded & Hung,XXL,Maya,Abreeza Davao,2,1361.84,0,2023-12-06,2023-12-18
+TXN-00434,Isabella Tan,Male,Accessories,Penshoppe,M,Credit Card,Ayala Makati,4,965.37,20,2023-03-14,2023-03-16
+TXN-00435,Liza Corpus,Male,Tops,Folded & Hung,M,GCash,SM North EDSA,1,920.55,0,2023-06-29,2023-07-08
+TXN-00436,Sophia Chan,Female,Tops,Uniqlo,M,Credit Card,SM North EDSA,4,359.26,20,2023-06-08,2023-06-09
+TXN-00437,Ryan Pascual,Male,Bottoms,Uniqlo,XL,Cash,BGC,2,872.8,10,2023-12-02,2023-12-04
+TXN-00438,Juan dela Cruz,Female,Accessories,Penshoppe,L,GCash,Abreeza Davao,3,877.67,10,2023-12-24,2024-01-01
+TXN-00439,Mark Aquino,Female,Tops,H&M,L,Debit Card,Abreeza Davao,2,846.75,0,2023-12-06,2023-12-07
+TXN-00440,Miguel Ramos,Male,Accessories,Bench,XL,Debit Card,Robinsons Galleria,2,840.13,5,2023-07-20,2023-07-25
+TXN-00441,Sophia Chan,Male,Activewear,H&M,M,Credit Card,Abreeza Davao,2,1500.37,0,2023-03-08,2023-03-15
+TXN-00442,Jose Garcia,Female,Tops,H&M,M,GCash,SM Mall of Asia,5,1484.47,50,2023-11-01,2023-11-04
+TXN-00443,Mark Aquino,Male,Accessories,Zara,XL,Cash,Ayala Makati,4,675.36,20,2023-12-29,2024-01-11
+TXN-00444,Miguel Ramos,Male,Bottoms,SM Department Store,M,Debit Card,Robinsons Galleria,4,1924.06,10,2023-02-13,2023-02-16
+TXN-00445,Kevin Navarro,Female,Dresses,Uniqlo,L,Debit Card,SM Mall of Asia,4,2738.42,0,2023-06-08,2023-06-21
+TXN-00446,Ana Reyes,Female,Tops,Penshoppe,XL,GCash,SM North EDSA,5,1034.18,30,2023-10-14,2023-10-25
+TXN-00447,Isabella Tan,Female,Accessories,Penshoppe,L,Maya,BGC,3,774.42,5,2023-07-12,2023-07-24
+TXN-00448,Maria Santos,Female,Outerwear,Penshoppe,L,GCash,BGC,2,3018.11,0,2023-11-26,2023-12-07
+TXN-00449,Bryan Lim,Male,Dresses,Bench,XL,GCash,SM North EDSA,3,2592.37,10,2023-06-18,2023-06-25
+TXN-00450,Angela Torres,Male,Accessories,Penshoppe,XL,Cash,Robinsons Galleria,5,637.3,30,2023-03-07,2023-03-13
+TXN-00451,Rosa Mendoza,Female,Footwear,Penshoppe,M,Credit Card,Abreeza Davao,4,3670.07,0,2023-12-10,2023-12-17
+TXN-00452,Sophia Chan,Female,Accessories,Folded & Hung,S,GCash,Trinoma,2,793.92,0,2023-12-26,2024-01-03
+TXN-00453,Camille Soriano,Male,Dresses,H&M,M,GCash,BGC,1,1738.22,30,2023-12-17,2023-12-31
+TXN-00454,Daniel Ong,Female,Footwear,Penshoppe,L,Credit Card,Trinoma,1,1628.41,0,2023-09-27,2023-10-04
+TXN-00455,Bryan Lim,Male,Tops,H&M,M,Debit Card,SM North EDSA,3,595.69,0,2023-02-17,2023-02-24
+TXN-00456,Adrian Flores,Female,Dresses,Bench,L,Cash,Trinoma,4,2129.39,10,2023-11-27,2023-11-29
+TXN-00457,Carlo Villanueva,Male,Accessories,Uniqlo,M,GCash,SM Cebu,1,811.65,25,2023-12-10,2023-12-21
+TXN-00458,Miguel Ramos,Female,Accessories,H&M,L,GCash,Robinsons Galleria,3,616.04,10,2023-08-05,2023-08-16
+TXN-00459,Ana Reyes,Male,Tops,Uniqlo,S,GCash,SM Mall of Asia,5,1051.1,50,2023-09-18,2023-10-02
+TXN-00460,Maria Santos,Male,Accessories,Uniqlo,L,GCash,Robinsons Galleria,3,418.68,15,2023-07-05,2023-07-14
+TXN-00461,Camille Soriano,Male,Bottoms,Folded & Hung,M,Credit Card,Ayala Makati,3,615.23,0,2023-01-10,2023-01-13
+TXN-00462,Ana Reyes,Female,Accessories,Oxygen,S,Cash,Abreeza Davao,3,427.58,50,2023-07-05,2023-07-16
+TXN-00463,Maria Santos,Female,Tops,H&M,M,GCash,Abreeza Davao,2,625.06,10,2023-06-08,2023-06-22
+TXN-00464,Christine Bautista,Female,Accessories,H&M,L,GCash,Robinsons Galleria,3,454.77,0,2023-04-03,2023-04-09
+TXN-00465,Liza Corpus,Female,Activewear,H&M,M,Cash,SM North EDSA,3,1309.23,10,2023-04-20,2023-04-22
+TXN-00466,Juan dela Cruz,Male,Tops,Penshoppe,S,GCash,SM North EDSA,2,465.05,5,2023-06-24,2023-06-27
+TXN-00467,Juan dela Cruz,Male,Activewear,Uniqlo,XXL,Credit Card,SM Cebu,2,845.89,0,2023-09-06,2023-09-15
+TXN-00468,Sophia Chan,Female,Bottoms,Bench,L,GCash,SM Cebu,5,1539.92,0,2023-04-09,2023-04-16
+TXN-00469,Isabella Tan,Male,Dresses,Uniqlo,XXL,Maya,Abreeza Davao,4,2294.41,10,2023-04-26,2023-05-05
+TXN-00470,Ryan Pascual,Female,Outerwear,H&M,M,Cash,SM Cebu,1,1255.92,20,2023-03-12,2023-03-15
+TXN-00471,Isabella Tan,Male,Footwear,Penshoppe,M,Cash,BGC,1,2103.32,10,2023-03-21,2023-04-02
+TXN-00472,Daniel Ong,Female,Accessories,Folded & Hung,XL,Maya,BGC,3,633.09,50,2023-02-09,2023-02-13
+TXN-00473,Daniel Ong,Male,Dresses,Oxygen,M,GCash,SM Mall of Asia,5,1596.86,0,2023-06-01,2023-06-15
+TXN-00474,Sophia Chan,Female,Bottoms,Zara,L,GCash,SM Cebu,3,809.25,0,2023-02-21,2023-02-22
+TXN-00475,Ana Reyes,Female,Bottoms,H&M,M,Maya,SM Mall of Asia,1,1129.22,0,2023-09-17,2023-09-30
+TXN-00476,Adrian Flores,Female,Accessories,SM Department Store,M,Maya,SM Cebu,2,922.87,0,2023-10-04,2023-10-05
+TXN-00477,Adrian Flores,Male,Outerwear,Bench,S,Debit Card,Abreeza Davao,4,3335.32,0,2023-09-27,2023-10-02
+TXN-00478,Kevin Navarro,Female,Outerwear,SM Department Store,S,GCash,Abreeza Davao,5,3781.09,20,2023-01-20,2023-01-28
+TXN-00479,Rosa Mendoza,Female,Outerwear,Bench,XS,Credit Card,SM Mall of Asia,2,4425.93,30,2023-12-05,2023-12-16
+TXN-00480,Christine Bautista,Female,Bottoms,SM Department Store,XS,Credit Card,Robinsons Galleria,4,1647.39,50,2023-06-22,2023-07-04
+TXN-00481,Ana Reyes,Female,Outerwear,Penshoppe,XXL,Cash,Abreeza Davao,5,2520.52,0,2023-11-13,2023-11-22
+TXN-00482,Ryan Pascual,Female,Tops,Oxygen,S,GCash,Robinsons Galleria,5,306.08,25,2023-03-09,2023-03-16
+TXN-00483,Ana Reyes,Female,Footwear,Oxygen,L,Credit Card,SM North EDSA,1,1924.63,5,2023-11-02,2023-11-11
+TXN-00484,Isabella Tan,Female,Tops,Bench,XL,Debit Card,BGC,2,1203.17,0,2023-07-12,2023-07-19
+TXN-00485,Liza Corpus,Female,Bottoms,Uniqlo,L,GCash,SM Mall of Asia,5,1779.17,25,2023-03-20,2023-04-03
+TXN-00486,Rosa Mendoza,Female,Bottoms,Folded & Hung,S,GCash,Trinoma,5,1929.15,15,2023-03-25,2023-03-29
+TXN-00487,Adrian Flores,Male,Bottoms,Uniqlo,L,Credit Card,Abreeza Davao,4,1127.53,0,2023-04-03,2023-04-07
+TXN-00488,Angela Torres,Male,Accessories,SM Department Store,L,Cash,Ayala Makati,1,797.01,10,2023-12-21,2023-12-29
+TXN-00489,Sophia Chan,Female,Bottoms,H&M,L,Cash,SM North EDSA,3,1318.2,0,2023-11-16,2023-11-22
+TXN-00490,Camille Soriano,Female,Bottoms,Uniqlo,L,Credit Card,Robinsons Galleria,1,1403.88,20,2023-03-26,2023-03-29
+TXN-00491,Ana Reyes,Female,Tops,Penshoppe,XXL,Cash,Abreeza Davao,3,563.65,10,2023-08-13,2023-08-18
+TXN-00492,Ryan Pascual,Female,Bottoms,Penshoppe,L,GCash,SM Mall of Asia,2,828.13,50,2023-01-23,2023-01-27
+TXN-00493,Daniel Ong,Male,Tops,Zara,M,Maya,Trinoma,2,822.0,0,2023-07-30,2023-08-11
+TXN-00494,Mark Aquino,Male,Tops,Uniqlo,L,Maya,SM Cebu,5,333.83,5,2023-07-06,2023-07-19
+TXN-00495,Juan dela Cruz,Female,Accessories,H&M,S,GCash,Trinoma,2,467.9,10,2023-12-13,2023-12-15
+TXN-00496,Mark Aquino,Male,Accessories,Uniqlo,XL,Cash,Ayala Makati,5,742.31,10,2023-05-02,2023-05-03
+TXN-00497,Ana Reyes,Female,Accessories,H&M,S,Maya,Robinsons Galleria,1,522.45,5,2023-08-16,2023-08-29
+TXN-00498,Daniel Ong,Male,Footwear,SM Department Store,M,Maya,SM North EDSA,2,1327.14,20,2023-11-09,2023-11-20
+TXN-00499,Jose Garcia,Female,Bottoms,Folded & Hung,XL,Cash,Trinoma,1,1200.09,25,2023-05-26,2023-06-02
+TXN-00500,Patricia Cruz,Female,Dresses,Uniqlo,L,GCash,SM Mall of Asia,1,905.31,30,2023-08-18,2023-08-28
+TXN-00501,Kevin Navarro,Female,Footwear,SM Department Store,M,Credit Card,Ayala Makati,2,2790.22,20,2023-04-30,2023-05-13
+TXN-00502,Kevin Navarro,Female,Footwear,Zara,M,Maya,SM Mall of Asia,1,885.29,25,2023-10-01,2023-10-02
+TXN-00503,Juan dela Cruz,Male,Tops,H&M,XL,Debit Card,Abreeza Davao,2,771.82,10,2023-05-03,2023-05-07
+TXN-00504,Ryan Pascual,Female,Bottoms,Folded & Hung,M,Cash,SM Cebu,2,1345.59,20,2023-06-08,2023-06-12
+TXN-00505,Carlo Villanueva,Female,Bottoms,Penshoppe,XL,Maya,SM North EDSA,2,539.65,5,2023-08-29,2023-08-31
+TXN-00506,Jose Garcia,Male,Bottoms,Bench,S,GCash,SM Mall of Asia,3,1463.12,5,2023-04-10,2023-04-12
+TXN-00507,Maria Santos,Female,Footwear,SM Department Store,L,Debit Card,Robinsons Galleria,1,1233.24,5,2023-07-08,2023-07-18
+TXN-00508,Rosa Mendoza,Female,Footwear,Uniqlo,XL,Credit Card,Abreeza Davao,4,2276.44,10,2023-12-14,2023-12-15
+TXN-00509,Maria Santos,Female,Accessories,SM Department Store,S,Maya,Abreeza Davao,2,239.23,0,2023-10-20,2023-10-28
+TXN-00510,Carlo Villanueva,Female,Outerwear,Oxygen,M,Cash,SM North EDSA,1,2515.42,50,2023-08-14,2023-08-24
+TXN-00511,Miguel Ramos,Female,Outerwear,Bench,S,Credit Card,Abreeza Davao,5,1845.64,5,2023-08-25,2023-09-05
+TXN-00512,Bryan Lim,Male,Accessories,Oxygen,L,Cash,Robinsons Galleria,2,460.48,0,2023-05-25,2023-06-06
+TXN-00513,Isabella Tan,Female,Activewear,Uniqlo,M,Debit Card,SM Mall of Asia,2,1640.84,10,2023-07-15,2023-07-29
+TXN-00514,Isabella Tan,Female,Tops,H&M,L,Maya,SM North EDSA,4,753.95,0,2023-09-15,2023-09-16
+TXN-00515,Christine Bautista,Male,Tops,H&M,S,Maya,BGC,3,1201.41,0,2023-09-28,2023-10-02
+TXN-00516,Carlo Villanueva,Male,Tops,Oxygen,S,Debit Card,Abreeza Davao,3,1297.31,0,2023-08-03,2023-08-15
+TXN-00517,Bryan Lim,Male,Accessories,Bench,XS,Cash,Abreeza Davao,2,400.82,10,2023-03-24,2023-03-25
+TXN-00518,Rosa Mendoza,Female,Dresses,Uniqlo,M,Credit Card,Robinsons Galleria,1,795.57,10,2023-04-13,2023-04-20
+TXN-00519,Christine Bautista,Female,Tops,Zara,L,Cash,SM Cebu,5,322.26,20,2023-11-06,2023-11-14
+TXN-00520,Jose Garcia,Male,Dresses,Zara,XL,Cash,SM Cebu,5,1893.61,20,2023-03-12,2023-03-16
+TXN-00521,Maria Santos,Female,Tops,Zara,L,Cash,Trinoma,1,1498.89,10,2023-05-09,2023-05-18
+TXN-00522,Angela Torres,Male,Dresses,Bench,M,Credit Card,Abreeza Davao,2,1438.9,5,2023-01-27,2023-01-31
+TXN-00523,Daniel Ong,Female,Bottoms,Penshoppe,XXL,Credit Card,BGC,5,1474.22,5,2023-11-25,2023-12-08
+TXN-00524,Christine Bautista,Female,Tops,Uniqlo,L,Cash,SM Mall of Asia,3,1236.48,20,2023-09-04,2023-09-18
+TXN-00525,Isabella Tan,Female,Footwear,SM Department Store,XL,Cash,SM North EDSA,1,2884.61,0,2023-07-10,2023-07-23
+TXN-00526,Ana Reyes,Female,Bottoms,Penshoppe,M,Cash,Abreeza Davao,4,1630.35,0,2023-10-11,2023-10-12
+TXN-00527,Christine Bautista,Male,Bottoms,Penshoppe,M,Debit Card,Ayala Makati,2,1923.42,20,2023-02-22,2023-02-25
+TXN-00528,Camille Soriano,Male,Bottoms,Folded & Hung,S,Maya,SM North EDSA,1,798.04,10,2023-12-31,2024-01-09
+TXN-00529,Ana Reyes,Male,Outerwear,Bench,L,Debit Card,Trinoma,5,1080.52,0,2023-09-22,2023-09-27
+TXN-00530,Miguel Ramos,Female,Footwear,Folded & Hung,S,Credit Card,SM Cebu,2,1286.62,0,2023-03-05,2023-03-09
+TXN-00531,Patricia Cruz,Female,Bottoms,Zara,M,Credit Card,BGC,3,688.33,30,2023-05-26,2023-06-09
+TXN-00532,Isabella Tan,Female,Accessories,SM Department Store,M,Maya,Abreeza Davao,2,734.57,25,2023-02-12,2023-02-24
+TXN-00533,Bryan Lim,Female,Accessories,Penshoppe,L,Credit Card,Robinsons Galleria,2,650.18,20,2023-03-24,2023-04-03
+TXN-00534,Juan dela Cruz,Female,Bottoms,Bench,L,Credit Card,Ayala Makati,3,825.95,10,2023-05-20,2023-05-26
+TXN-00535,Miguel Ramos,Female,Bottoms,Zara,S,Cash,Abreeza Davao,3,1548.2,10,2023-08-19,2023-08-29
+TXN-00536,Camille Soriano,Female,Tops,SM Department Store,M,Cash,BGC,2,1219.28,50,2023-09-20,2023-09-30
+TXN-00537,Carlo Villanueva,Female,Tops,Zara,L,Credit Card,Trinoma,3,500.35,50,2023-03-17,2023-03-30
+TXN-00538,Bryan Lim,Male,Accessories,Bench,XXL,Credit Card,SM Mall of Asia,1,684.8,0,2023-08-12,2023-08-23
+TXN-00539,Carlo Villanueva,Female,Tops,Zara,L,GCash,Ayala Makati,3,1196.51,20,2023-02-16,2023-03-02
+TXN-00540,Christine Bautista,Male,Footwear,Zara,XL,Cash,Trinoma,3,1165.51,0,2023-04-24,2023-04-30
+TXN-00541,Jose Garcia,Female,Accessories,Zara,L,Cash,Abreeza Davao,2,854.44,0,2023-08-19,2023-08-23
+TXN-00542,Camille Soriano,Female,Tops,Zara,L,Maya,SM Mall of Asia,1,1456.66,15,2023-06-28,2023-07-03
+TXN-00543,Jose Garcia,Male,Footwear,SM Department Store,S,Cash,Ayala Makati,4,1144.92,10,2023-01-14,2023-01-17
+TXN-00544,Mark Aquino,Female,Bottoms,H&M,L,Credit Card,SM Mall of Asia,4,537.52,30,2023-08-01,2023-08-12
+TXN-00545,Isabella Tan,Female,Activewear,Bench,L,Maya,SM Mall of Asia,5,966.94,0,2023-01-28,2023-02-06
+TXN-00546,Maria Santos,Male,Footwear,Uniqlo,L,Cash,Ayala Makati,3,2966.51,10,2023-07-22,2023-07-26
+TXN-00547,Juan dela Cruz,Male,Outerwear,Bench,M,Cash,Ayala Makati,3,4831.69,30,2023-09-15,2023-09-22
+TXN-00548,Maria Santos,Female,Footwear,Uniqlo,M,Credit Card,SM Mall of Asia,1,2068.29,30,2023-07-11,2023-07-16
+TXN-00549,Mark Aquino,Female,Tops,Uniqlo,M,Credit Card,Trinoma,4,1157.02,0,2023-05-01,2023-05-06
+TXN-00550,Juan dela Cruz,Female,Accessories,Bench,M,GCash,BGC,5,259.8,5,2023-07-17,2023-07-18
+TXN-00551,Miguel Ramos,Female,Activewear,Penshoppe,S,Maya,SM Cebu,1,1534.92,15,2023-02-11,2023-02-20
+TXN-00552,Bryan Lim,Female,Accessories,Bench,XL,Cash,Ayala Makati,3,700.79,0,2023-07-11,2023-07-21
+TXN-00553,Sophia Chan,Female,Outerwear,SM Department Store,S,GCash,Abreeza Davao,4,1406.61,50,2023-04-25,2023-05-07
+TXN-00554,Rosa Mendoza,Female,Dresses,Oxygen,S,GCash,SM North EDSA,5,2452.95,30,2023-01-15,2023-01-18
+TXN-00555,Carlo Villanueva,Female,Tops,Bench,M,Cash,Robinsons Galleria,2,1319.35,0,2023-06-13,2023-06-24
+TXN-00556,Juan dela Cruz,Male,Tops,Folded & Hung,L,GCash,SM Mall of Asia,4,1019.49,0,2023-02-20,2023-03-03
+TXN-00557,Adrian Flores,Male,Accessories,H&M,M,Credit Card,SM Mall of Asia,5,295.84,0,2023-11-29,2023-12-06
+TXN-00558,Daniel Ong,Male,Bottoms,Penshoppe,M,Credit Card,Robinsons Galleria,1,1974.77,30,2023-06-21,2023-06-30
+TXN-00559,Mark Aquino,Female,Outerwear,Bench,L,Cash,SM Cebu,2,4129.54,0,2023-03-16,2023-03-24
+TXN-00560,Angela Torres,Female,Dresses,H&M,M,Credit Card,Robinsons Galleria,5,1432.29,10,2023-03-12,2023-03-13
+TXN-00561,Mark Aquino,Female,Bottoms,SM Department Store,XL,Credit Card,Ayala Makati,5,1141.57,10,2023-01-20,2023-01-26
+TXN-00562,Daniel Ong,Male,Tops,Zara,XL,Maya,Robinsons Galleria,3,743.69,10,2023-05-27,2023-06-07
+TXN-00563,Angela Torres,Male,Outerwear,Bench,M,Cash,SM Mall of Asia,4,3022.84,0,2023-08-30,2023-09-10
+TXN-00564,Christine Bautista,Male,Bottoms,Bench,M,Credit Card,Robinsons Galleria,3,1010.85,0,2023-12-23,2023-12-30
+TXN-00565,Ana Reyes,Male,Outerwear,Uniqlo,L,Credit Card,SM North EDSA,2,4397.3,30,2023-03-13,2023-03-26
+TXN-00566,Camille Soriano,Female,Bottoms,Penshoppe,XS,GCash,Abreeza Davao,5,1732.5,30,2023-12-28,2024-01-06
+TXN-00567,Bryan Lim,Male,Accessories,Penshoppe,M,GCash,Ayala Makati,3,283.43,20,2023-08-29,2023-09-04
+TXN-00568,Jose Garcia,Male,Tops,Penshoppe,M,GCash,Robinsons Galleria,4,1451.95,0,2023-08-18,2023-08-30
+TXN-00569,Isabella Tan,Female,Accessories,SM Department Store,XL,Maya,SM Mall of Asia,2,707.47,5,2023-11-12,2023-11-19
+TXN-00570,Juan dela Cruz,Male,Footwear,Oxygen,XS,Maya,Trinoma,1,3450.86,15,2023-01-03,2023-01-10
+TXN-00571,Carlo Villanueva,Female,Footwear,Uniqlo,L,Credit Card,Abreeza Davao,3,3062.39,0,2023-02-10,2023-02-13
+TXN-00572,Mark Aquino,Female,Tops,Oxygen,L,GCash,Ayala Makati,2,821.58,30,2023-01-10,2023-01-15
+TXN-00573,Isabella Tan,Male,Accessories,Penshoppe,M,Maya,SM Mall of Asia,1,786.04,15,2023-05-12,2023-05-19
+TXN-00574,Juan dela Cruz,Female,Dresses,Uniqlo,S,Debit Card,SM Cebu,3,2916.14,0,2023-04-21,2023-04-24
+TXN-00575,Sophia Chan,Female,Tops,Penshoppe,XXL,Maya,SM North EDSA,2,623.1,30,2023-03-18,2023-03-31
+TXN-00576,Ana Reyes,Female,Tops,H&M,M,Credit Card,BGC,2,1268.84,50,2023-10-08,2023-10-17
+TXN-00577,Patricia Cruz,Male,Tops,Folded & Hung,L,Cash,SM Cebu,3,944.81,0,2023-11-08,2023-11-16
+TXN-00578,Ryan Pascual,Female,Accessories,H&M,S,Credit Card,BGC,2,585.8,10,2023-09-28,2023-10-02
+TXN-00579,Ryan Pascual,Female,Accessories,Uniqlo,M,GCash,SM North EDSA,5,547.46,5,2023-08-05,2023-08-19
+TXN-00580,Angela Torres,Male,Footwear,H&M,M,Credit Card,Robinsons Galleria,3,3138.28,5,2023-02-26,2023-03-02
+TXN-00581,Ana Reyes,Female,Tops,Bench,S,Credit Card,Ayala Makati,2,621.07,0,2023-05-28,2023-06-02
+TXN-00582,Adrian Flores,Female,Bottoms,Oxygen,S,Maya,Robinsons Galleria,1,1776.57,10,2023-05-02,2023-05-16
+TXN-00583,Patricia Cruz,Female,Footwear,H&M,XL,Credit Card,SM North EDSA,1,3457.34,50,2023-06-04,2023-06-16
+TXN-00584,Maria Santos,Male,Footwear,Uniqlo,S,Maya,SM North EDSA,5,1076.32,10,2023-03-04,2023-03-07
+TXN-00585,Bryan Lim,Female,Activewear,H&M,S,Credit Card,SM North EDSA,3,1821.45,0,2023-01-25,2023-02-07
+TXN-00586,Liza Corpus,Male,Tops,H&M,M,Credit Card,BGC,2,591.64,15,2023-05-03,2023-05-11
+TXN-00587,Ryan Pascual,Male,Accessories,Bench,L,Credit Card,Abreeza Davao,2,570.77,5,2023-08-03,2023-08-04
+TXN-00588,Camille Soriano,Male,Bottoms,Zara,S,Maya,SM Mall of Asia,1,1414.5,25,2023-11-24,2023-12-03
+TXN-00589,Ryan Pascual,Male,Bottoms,Penshoppe,L,Cash,Ayala Makati,5,1067.48,10,2023-11-15,2023-11-22
+TXN-00590,Kevin Navarro,Male,Accessories,Zara,S,Cash,Robinsons Galleria,1,221.96,0,2023-08-23,2023-08-30
+TXN-00591,Mark Aquino,Male,Accessories,SM Department Store,XS,Debit Card,Robinsons Galleria,1,879.76,0,2023-02-02,2023-02-11
+TXN-00592,Patricia Cruz,Female,Activewear,SM Department Store,S,Cash,SM Cebu,5,771.76,20,2023-02-26,2023-03-07
+TXN-00593,Bryan Lim,Male,Tops,H&M,XL,GCash,BGC,3,553.54,0,2023-09-13,2023-09-16
+TXN-00594,Camille Soriano,Male,Tops,H&M,S,GCash,SM North EDSA,2,1256.4,20,2023-11-02,2023-11-09
+TXN-00595,Miguel Ramos,Female,Accessories,Bench,XS,Credit Card,Trinoma,3,471.27,0,2023-10-02,2023-10-06
+TXN-00596,Liza Corpus,Female,Footwear,SM Department Store,M,GCash,SM North EDSA,4,3616.02,5,2023-01-09,2023-01-14
+TXN-00597,Adrian Flores,Female,Bottoms,Penshoppe,XL,Cash,SM North EDSA,4,1550.78,10,2023-11-20,2023-11-24
+TXN-00598,Mark Aquino,Male,Tops,Uniqlo,M,GCash,Trinoma,4,630.52,30,2023-09-21,2023-09-27
+TXN-00599,Rosa Mendoza,Male,Tops,Penshoppe,M,Credit Card,Robinsons Galleria,5,311.18,30,2023-10-22,2023-11-02
+TXN-00600,Maria Santos,Male,Dresses,Bench,XS,GCash,SM Cebu,1,2874.35,0,2023-05-04,2023-05-06
+TXN-00601,Daniel Ong,Male,Tops,H&M,M,Cash,SM Mall of Asia,3,401.74,5,2023-03-15,2023-03-23
+TXN-00602,Maria Santos,Male,Bottoms,Bench,L,GCash,Trinoma,2,1579.11,0,2023-05-30,2023-06-13
+TXN-00603,Mark Aquino,Male,Tops,Zara,L,Cash,BGC,4,885.29,10,2023-08-08,2023-08-14
+TXN-00604,Adrian Flores,Male,Bottoms,Penshoppe,M,Credit Card,Abreeza Davao,3,1636.25,10,2023-01-01,2023-01-03
+TXN-00605,Bryan Lim,Male,Tops,Bench,M,Cash,Ayala Makati,4,1127.73,30,2023-11-11,2023-11-20
+TXN-00606,Maria Santos,Female,Footwear,H&M,S,Cash,BGC,4,2865.89,30,2023-06-30,2023-07-12
+TXN-00607,Angela Torres,Male,Tops,Bench,M,Maya,Trinoma,2,887.99,5,2023-05-04,2023-05-18
+TXN-00608,Maria Santos,Male,Outerwear,Penshoppe,S,Credit Card,SM Mall of Asia,5,4170.73,10,2023-10-20,2023-10-24
+TXN-00609,Sophia Chan,Female,Tops,Zara,L,Debit Card,Robinsons Galleria,1,410.66,25,2023-08-02,2023-08-03
+TXN-00610,Ryan Pascual,Female,Footwear,Bench,XXL,Debit Card,Abreeza Davao,5,1508.11,20,2023-04-06,2023-04-11
+TXN-00611,Jose Garcia,Male,Dresses,SM Department Store,XXL,GCash,Abreeza Davao,3,2259.29,0,2023-12-07,2023-12-14
+TXN-00612,Liza Corpus,Female,Accessories,Bench,XL,Cash,Abreeza Davao,5,443.96,5,2023-12-09,2023-12-20
+TXN-00613,Isabella Tan,Female,Footwear,Penshoppe,L,Credit Card,SM North EDSA,3,2659.98,10,2023-02-13,2023-02-23
+TXN-00614,Mark Aquino,Male,Bottoms,Zara,L,Maya,Ayala Makati,3,1208.89,0,2023-09-26,2023-10-06
+TXN-00615,Daniel Ong,Female,Bottoms,Penshoppe,M,Credit Card,Robinsons Galleria,1,1295.38,0,2023-07-04,2023-07-05
+TXN-00616,Miguel Ramos,Female,Accessories,Bench,L,Cash,Robinsons Galleria,2,539.4,0,2023-02-04,2023-02-18
+TXN-00617,Juan dela Cruz,Male,Activewear,Uniqlo,M,GCash,Abreeza Davao,1,1617.9,15,2023-09-27,2023-09-29
+TXN-00618,Rosa Mendoza,Male,Accessories,Penshoppe,M,Maya,Robinsons Galleria,5,463.63,0,2023-10-06,2023-10-10
+TXN-00619,Christine Bautista,Female,Footwear,SM Department Store,L,Maya,Ayala Makati,3,3048.14,0,2023-09-17,2023-09-30
+TXN-00620,Ana Reyes,Female,Accessories,Penshoppe,M,Cash,Ayala Makati,4,415.73,0,2023-09-17,2023-09-30
+TXN-00621,Juan dela Cruz,Male,Footwear,SM Department Store,M,GCash,SM Cebu,4,1603.49,20,2023-10-11,2023-10-21
+TXN-00622,Mark Aquino,Male,Tops,Oxygen,XL,Cash,Trinoma,3,443.79,25,2023-01-11,2023-01-23
+TXN-00623,Isabella Tan,Male,Footwear,Uniqlo,S,Cash,Trinoma,1,1415.27,10,2023-07-19,2023-07-30
+TXN-00624,Daniel Ong,Female,Activewear,Oxygen,M,Maya,SM Cebu,2,678.33,10,2023-08-29,2023-09-07
+TXN-00625,Bryan Lim,Female,Tops,Uniqlo,XL,Cash,SM Mall of Asia,1,942.04,50,2023-01-23,2023-01-27
+TXN-00626,Patricia Cruz,Male,Accessories,Folded & Hung,L,Credit Card,Trinoma,3,808.75,0,2023-11-22,2023-11-30
+TXN-00627,Ana Reyes,Female,Tops,Bench,M,Cash,Ayala Makati,3,521.18,0,2023-07-18,2023-07-22
+TXN-00628,Camille Soriano,Female,Footwear,Zara,S,Maya,Ayala Makati,2,1491.43,0,2023-07-11,2023-07-25
+TXN-00629,Jose Garcia,Male,Tops,Uniqlo,M,Maya,Trinoma,5,880.04,0,2023-05-10,2023-05-16
+TXN-00630,Isabella Tan,Male,Footwear,Uniqlo,XL,GCash,Ayala Makati,5,3117.67,5,2023-01-09,2023-01-14
+TXN-00631,Rosa Mendoza,Female,Outerwear,H&M,L,Maya,SM Cebu,2,4905.43,30,2023-07-02,2023-07-03
+TXN-00632,Sophia Chan,Female,Bottoms,Zara,M,Cash,Abreeza Davao,5,1285.96,15,2023-02-04,2023-02-08
+TXN-00633,Ana Reyes,Female,Accessories,Bench,S,Credit Card,Abreeza Davao,4,425.4,10,2023-06-26,2023-06-30
+TXN-00634,Camille Soriano,Female,Outerwear,Bench,XS,Credit Card,Robinsons Galleria,5,1401.1,30,2023-05-04,2023-05-16
+TXN-00635,Camille Soriano,Male,Dresses,Zara,XXL,Cash,BGC,5,1064.88,0,2023-12-03,2023-12-05
+TXN-00636,Juan dela Cruz,Male,Tops,Zara,M,Credit Card,BGC,5,571.98,0,2023-11-18,2023-11-30
+TXN-00637,Daniel Ong,Female,Bottoms,Folded & Hung,L,Debit Card,Abreeza Davao,4,768.16,10,2023-02-23,2023-03-08
+TXN-00638,Rosa Mendoza,Male,Tops,Zara,S,Cash,SM North EDSA,5,315.98,15,2023-10-25,2023-11-02
+TXN-00639,Mark Aquino,Male,Activewear,Folded & Hung,L,Credit Card,SM Cebu,4,1300.2,0,2023-06-20,2023-06-24
+TXN-00640,Ryan Pascual,Male,Dresses,Zara,XL,Cash,Ayala Makati,2,1257.35,10,2023-03-10,2023-03-22
+TXN-00641,Christine Bautista,Male,Footwear,Penshoppe,L,Cash,Trinoma,1,3916.74,15,2023-01-23,2023-02-02
+TXN-00642,Angela Torres,Male,Outerwear,Bench,S,Debit Card,Abreeza Davao,2,3212.44,15,2023-06-30,2023-07-12
+TXN-00643,Sophia Chan,Male,Footwear,SM Department Store,L,Credit Card,SM Cebu,1,3030.74,15,2023-10-07,2023-10-11
+TXN-00644,Angela Torres,Male,Accessories,H&M,L,Credit Card,Abreeza Davao,2,300.02,5,2023-06-23,2023-06-30
+TXN-00645,Angela Torres,Male,Tops,Bench,M,Maya,SM Mall of Asia,1,1341.15,0,2023-11-26,2023-11-30
+TXN-00646,Patricia Cruz,Female,Outerwear,Uniqlo,XL,Cash,Ayala Makati,1,2962.51,10,2023-03-31,2023-04-09
+TXN-00647,Christine Bautista,Female,Tops,Folded & Hung,L,Credit Card,SM Mall of Asia,3,1346.26,0,2023-12-17,2023-12-23
+TXN-00648,Mark Aquino,Female,Outerwear,H&M,XL,Credit Card,Ayala Makati,1,3295.26,30,2023-08-26,2023-09-08
+TXN-00649,Ana Reyes,Female,Outerwear,Uniqlo,L,GCash,SM Cebu,1,2876.59,10,2023-12-23,2023-12-28
+TXN-00650,Liza Corpus,Female,Accessories,Uniqlo,S,Debit Card,Robinsons Galleria,3,551.38,5,2023-09-03,2023-09-10
+TXN-00651,Rosa Mendoza,Male,Tops,Penshoppe,M,Maya,Abreeza Davao,5,520.24,20,2023-11-20,2023-11-28
+TXN-00652,Camille Soriano,Female,Bottoms,Uniqlo,S,Credit Card,Abreeza Davao,5,576.07,10,2023-04-04,2023-04-13
+TXN-00653,Jose Garcia,Female,Bottoms,Uniqlo,XL,Maya,SM North EDSA,3,1910.6,5,2023-03-11,2023-03-22
+TXN-00654,Rosa Mendoza,Female,Bottoms,Bench,L,Cash,Trinoma,4,1215.59,20,2023-02-02,2023-02-08
+TXN-00655,Jose Garcia,Male,Tops,Zara,L,Cash,SM Mall of Asia,1,1285.54,25,2023-08-23,2023-08-28
+TXN-00656,Carlo Villanueva,Male,Dresses,Uniqlo,M,Cash,Abreeza Davao,1,1560.7,15,2023-01-19,2023-01-24
+TXN-00657,Patricia Cruz,Male,Footwear,SM Department Store,S,Credit Card,SM Cebu,3,1036.06,0,2023-05-31,2023-06-06
+TXN-00658,Patricia Cruz,Male,Bottoms,SM Department Store,L,GCash,Robinsons Galleria,3,1443.17,10,2023-04-14,2023-04-23
+TXN-00659,Angela Torres,Female,Bottoms,Penshoppe,M,GCash,Trinoma,4,579.41,20,2023-01-23,2023-01-31
+TXN-00660,Daniel Ong,Female,Bottoms,Zara,S,Debit Card,SM Cebu,5,722.8,0,2023-04-13,2023-04-21
+TXN-00661,Jose Garcia,Male,Accessories,Uniqlo,L,GCash,SM Mall of Asia,2,649.27,0,2023-01-22,2023-01-24
+TXN-00662,Adrian Flores,Female,Footwear,Oxygen,XS,GCash,SM North EDSA,5,1771.27,25,2023-06-11,2023-06-24
+TXN-00663,Bryan Lim,Female,Dresses,Penshoppe,M,Cash,Abreeza Davao,1,2984.4,0,2023-06-08,2023-06-20
+TXN-00664,Liza Corpus,Male,Footwear,Zara,M,Cash,SM Cebu,3,1178.04,20,2023-09-21,2023-09-29
+TXN-00665,Patricia Cruz,Male,Activewear,H&M,S,GCash,Trinoma,4,1645.67,10,2023-07-23,2023-08-05
+TXN-00666,Ryan Pascual,Male,Dresses,Penshoppe,XXL,Credit Card,Ayala Makati,5,2054.16,10,2023-10-06,2023-10-20
+TXN-00667,Patricia Cruz,Male,Tops,Bench,S,Maya,Robinsons Galleria,4,1247.89,0,2023-08-31,2023-09-06
+TXN-00668,Christine Bautista,Male,Dresses,Zara,S,Cash,Trinoma,5,1140.65,20,2023-05-10,2023-05-14
+TXN-00669,Jose Garcia,Male,Tops,Zara,S,Cash,SM Cebu,1,926.09,5,2023-01-19,2023-01-25
+TXN-00670,Ana Reyes,Male,Outerwear,Penshoppe,L,Credit Card,Robinsons Galleria,2,2801.06,10,2023-11-28,2023-12-04
+TXN-00671,Carlo Villanueva,Male,Bottoms,H&M,M,Cash,Abreeza Davao,4,1163.08,15,2023-04-08,2023-04-15
+TXN-00672,Ryan Pascual,Female,Dresses,Uniqlo,L,Cash,Ayala Makati,4,2663.4,20,2023-05-27,2023-05-28
+TXN-00673,Kevin Navarro,Male,Dresses,Zara,XS,GCash,SM North EDSA,2,2975.08,50,2023-07-02,2023-07-12
+TXN-00674,Juan dela Cruz,Female,Outerwear,Penshoppe,XS,Cash,Trinoma,4,2220.52,10,2023-01-25,2023-02-08
+TXN-00675,Liza Corpus,Male,Outerwear,Oxygen,M,GCash,SM North EDSA,4,3483.11,5,2023-12-02,2023-12-06
+TXN-00676,Angela Torres,Female,Bottoms,Penshoppe,XL,Credit Card,Ayala Makati,5,1413.45,50,2023-06-19,2023-07-01
+TXN-00677,Rosa Mendoza,Male,Tops,Uniqlo,XL,Cash,Robinsons Galleria,5,1187.11,15,2023-05-20,2023-05-23
+TXN-00678,Ana Reyes,Male,Bottoms,Bench,S,Credit Card,Abreeza Davao,2,1920.39,0,2023-03-05,2023-03-06
+TXN-00679,Mark Aquino,Female,Tops,Bench,M,Maya,SM Cebu,1,548.35,0,2023-07-08,2023-07-13
+TXN-00680,Bryan Lim,Female,Accessories,H&M,XL,Credit Card,Ayala Makati,4,367.82,20,2023-08-12,2023-08-21
+TXN-00681,Sophia Chan,Female,Bottoms,Penshoppe,M,Maya,SM Mall of Asia,1,1489.64,5,2023-07-24,2023-08-03
+TXN-00682,Isabella Tan,Male,Activewear,SM Department Store,XL,Cash,Robinsons Galleria,2,734.59,15,2023-08-14,2023-08-24
+TXN-00683,Juan dela Cruz,Male,Accessories,Bench,S,Maya,SM North EDSA,2,338.05,10,2023-07-17,2023-07-29
+TXN-00684,Ryan Pascual,Female,Outerwear,Uniqlo,XL,Cash,Trinoma,5,1299.26,0,2023-06-23,2023-06-30
+TXN-00685,Christine Bautista,Female,Tops,Penshoppe,L,GCash,Ayala Makati,4,302.21,15,2023-04-06,2023-04-11
+TXN-00686,Carlo Villanueva,Female,Dresses,Bench,XL,GCash,SM North EDSA,3,1680.21,0,2023-09-12,2023-09-15
+TXN-00687,Maria Santos,Female,Dresses,Bench,L,Debit Card,Robinsons Galleria,2,2024.15,10,2023-12-21,2023-12-25
+TXN-00688,Sophia Chan,Male,Footwear,Uniqlo,M,Credit Card,SM North EDSA,4,1731.03,10,2023-09-12,2023-09-18
+TXN-00689,Patricia Cruz,Female,Accessories,Uniqlo,XL,Cash,Ayala Makati,1,384.18,10,2023-07-08,2023-07-12
+TXN-00690,Adrian Flores,Male,Outerwear,Uniqlo,M,Cash,Robinsons Galleria,5,3826.82,20,2023-09-23,2023-09-30
+TXN-00691,Adrian Flores,Male,Tops,H&M,M,Maya,SM Mall of Asia,1,1142.59,20,2023-05-17,2023-05-27
+TXN-00692,Mark Aquino,Male,Footwear,H&M,L,GCash,Ayala Makati,2,2251.9,20,2023-02-12,2023-02-26
+TXN-00693,Jose Garcia,Female,Bottoms,Bench,L,Maya,SM Cebu,2,1530.08,0,2023-08-06,2023-08-10
+TXN-00694,Patricia Cruz,Male,Tops,Uniqlo,XL,Cash,BGC,1,1407.69,0,2023-02-10,2023-02-18
+TXN-00695,Jose Garcia,Male,Bottoms,Folded & Hung,S,Credit Card,Abreeza Davao,2,1680.74,10,2023-08-09,2023-08-18
+TXN-00696,Rosa Mendoza,Female,Tops,H&M,L,Cash,Ayala Makati,4,1049.07,30,2023-11-05,2023-11-16
+TXN-00697,Jose Garcia,Male,Tops,Zara,L,Debit Card,Robinsons Galleria,2,1092.42,20,2023-04-03,2023-04-14
+TXN-00698,Maria Santos,Female,Tops,Penshoppe,S,GCash,Trinoma,5,1419.4,20,2023-10-07,2023-10-13
+TXN-00699,Juan dela Cruz,Male,Activewear,SM Department Store,M,Debit Card,Abreeza Davao,4,1136.71,5,2023-05-31,2023-06-05
+TXN-00700,Mark Aquino,Female,Footwear,SM Department Store,M,Credit Card,Ayala Makati,3,2541.6,10,2023-06-14,2023-06-27
+TXN-00701,Rosa Mendoza,Female,Activewear,H&M,M,GCash,SM Mall of Asia,2,1470.45,10,2023-02-22,2023-03-08
+TXN-00702,Liza Corpus,Male,Bottoms,Folded & Hung,XXL,GCash,Trinoma,2,1861.62,0,2023-02-10,2023-02-18
+TXN-00703,Sophia Chan,Male,Bottoms,Bench,L,Credit Card,SM Mall of Asia,5,1738.95,0,2023-06-17,2023-06-29
+TXN-00704,Bryan Lim,Male,Footwear,Bench,L,Maya,SM Cebu,5,1027.51,30,2023-12-05,2023-12-16
+TXN-00705,Ana Reyes,Male,Bottoms,SM Department Store,XXL,Debit Card,Trinoma,1,747.88,0,2023-06-01,2023-06-13
+TXN-00706,Camille Soriano,Female,Tops,SM Department Store,M,Maya,SM North EDSA,1,668.13,0,2023-06-06,2023-06-14
+TXN-00707,Camille Soriano,Male,Accessories,Bench,XL,GCash,BGC,1,798.17,0,2023-08-17,2023-08-25
+TXN-00708,Christine Bautista,Female,Tops,Penshoppe,M,Credit Card,Trinoma,5,982.05,30,2023-11-05,2023-11-08
+TXN-00709,Ana Reyes,Male,Accessories,Bench,XL,Credit Card,Abreeza Davao,1,429.89,10,2023-08-07,2023-08-19
+TXN-00710,Maria Santos,Female,Accessories,Penshoppe,S,Debit Card,Trinoma,1,298.48,15,2023-03-27,2023-04-09
+TXN-00711,Ana Reyes,Female,Tops,SM Department Store,XL,Cash,Robinsons Galleria,3,1125.41,30,2023-12-20,2023-12-26
+TXN-00712,Liza Corpus,Female,Tops,H&M,S,GCash,BGC,1,1138.68,5,2023-08-16,2023-08-19
+TXN-00713,Patricia Cruz,Female,Outerwear,Penshoppe,M,GCash,Robinsons Galleria,2,4769.7,15,2023-06-29,2023-07-02
+TXN-00714,Rosa Mendoza,Male,Footwear,Uniqlo,L,GCash,SM North EDSA,5,2400.51,0,2023-08-17,2023-08-29
+TXN-00715,Ana Reyes,Male,Tops,Bench,M,Debit Card,Trinoma,4,891.55,0,2023-01-22,2023-01-31
+TXN-00716,Angela Torres,Female,Activewear,Penshoppe,L,Credit Card,SM Mall of Asia,3,619.66,20,2023-06-30,2023-07-08
+TXN-00717,Jose Garcia,Female,Tops,H&M,M,Credit Card,SM Mall of Asia,5,346.83,20,2023-11-11,2023-11-14
+TXN-00718,Juan dela Cruz,Female,Accessories,Folded & Hung,L,Cash,Ayala Makati,5,544.62,5,2023-08-11,2023-08-20
+TXN-00719,Patricia Cruz,Male,Activewear,SM Department Store,S,Credit Card,SM Cebu,2,982.48,5,2023-05-21,2023-06-01
+TXN-00720,Juan dela Cruz,Female,Tops,Bench,S,Credit Card,Abreeza Davao,1,599.44,10,2023-11-24,2023-11-25
+TXN-00721,Carlo Villanueva,Female,Tops,Oxygen,M,Credit Card,BGC,2,408.59,0,2023-01-30,2023-02-08
+TXN-00722,Camille Soriano,Male,Tops,SM Department Store,M,Maya,SM Cebu,1,1453.29,0,2023-02-08,2023-02-09
+TXN-00723,Daniel Ong,Male,Bottoms,SM Department Store,S,Debit Card,Trinoma,1,1752.94,0,2023-12-10,2023-12-24
+TXN-00724,Sophia Chan,Female,Tops,Uniqlo,M,Cash,SM Cebu,5,989.24,0,2023-11-23,2023-12-07
+TXN-00725,Miguel Ramos,Female,Accessories,Uniqlo,M,Credit Card,Ayala Makati,1,959.63,20,2023-07-27,2023-07-29
+TXN-00726,Maria Santos,Female,Tops,Penshoppe,S,Debit Card,SM Cebu,3,1498.49,0,2023-07-06,2023-07-20
+TXN-00727,Sophia Chan,Male,Footwear,Bench,L,Cash,BGC,3,2950.3,0,2023-09-20,2023-10-01
+TXN-00728,Daniel Ong,Female,Activewear,Penshoppe,XL,Cash,SM North EDSA,3,903.27,10,2023-12-14,2023-12-15
+TXN-00729,Carlo Villanueva,Male,Outerwear,Penshoppe,S,Cash,Ayala Makati,5,1159.93,25,2023-03-23,2023-04-05
+TXN-00730,Bryan Lim,Male,Accessories,Uniqlo,L,GCash,SM North EDSA,2,804.02,0,2023-01-16,2023-01-17
+TXN-00731,Liza Corpus,Male,Bottoms,Zara,L,Cash,Trinoma,4,1204.75,0,2023-03-15,2023-03-22
+TXN-00732,Carlo Villanueva,Female,Accessories,Uniqlo,M,Debit Card,Ayala Makati,1,720.21,5,2023-11-08,2023-11-11
+TXN-00733,Christine Bautista,Female,Footwear,Bench,L,Credit Card,Trinoma,4,3730.43,20,2023-12-14,2023-12-28
+TXN-00734,Christine Bautista,Female,Bottoms,Folded & Hung,M,GCash,Trinoma,2,771.23,10,2023-08-13,2023-08-24
+TXN-00735,Patricia Cruz,Male,Tops,Oxygen,M,Cash,SM Cebu,2,1001.4,20,2023-01-18,2023-01-22
+TXN-00736,Rosa Mendoza,Female,Dresses,SM Department Store,XS,Credit Card,SM North EDSA,5,2122.48,50,2023-03-06,2023-03-08
+TXN-00737,Juan dela Cruz,Male,Bottoms,Folded & Hung,L,GCash,Trinoma,3,1236.59,20,2023-02-04,2023-02-16
+TXN-00738,Kevin Navarro,Female,Tops,H&M,L,Maya,SM North EDSA,3,408.49,15,2023-05-01,2023-05-04
+TXN-00739,Kevin Navarro,Male,Bottoms,Folded & Hung,XS,Maya,SM North EDSA,2,1020.94,10,2023-11-27,2023-11-28
+TXN-00740,Kevin Navarro,Male,Bottoms,Bench,M,GCash,Ayala Makati,5,998.96,0,2023-07-07,2023-07-11
+TXN-00741,Mark Aquino,Female,Outerwear,Uniqlo,XXL,Debit Card,Robinsons Galleria,5,3679.53,50,2023-07-05,2023-07-14
+TXN-00742,Ryan Pascual,Male,Accessories,Penshoppe,M,Maya,SM Cebu,1,885.19,5,2023-07-16,2023-07-24
+TXN-00743,Miguel Ramos,Female,Outerwear,Penshoppe,M,Maya,Trinoma,3,2318.21,0,2023-10-18,2023-10-24
+TXN-00744,Daniel Ong,Female,Tops,Bench,XL,Cash,SM North EDSA,2,1131.41,15,2023-01-17,2023-01-18
+TXN-00745,Adrian Flores,Male,Bottoms,H&M,L,Cash,Abreeza Davao,4,931.33,0,2023-11-06,2023-11-16
+TXN-00746,Miguel Ramos,Female,Footwear,SM Department Store,L,Cash,Robinsons Galleria,3,3823.62,10,2023-03-20,2023-03-31
+TXN-00747,Juan dela Cruz,Male,Tops,H&M,L,GCash,Trinoma,1,1275.28,10,2023-12-14,2023-12-25
+TXN-00748,Ana Reyes,Female,Bottoms,Bench,XL,Credit Card,Abreeza Davao,5,1324.14,10,2023-08-19,2023-08-29
+TXN-00749,Christine Bautista,Female,Outerwear,SM Department Store,M,Credit Card,SM Cebu,2,2818.3,20,2023-07-09,2023-07-17
+TXN-00750,Sophia Chan,Female,Tops,H&M,M,Maya,SM Cebu,3,676.42,0,2023-07-10,2023-07-21
+TXN-00751,Rosa Mendoza,Male,Footwear,Uniqlo,M,Maya,SM North EDSA,4,1833.48,10,2023-08-16,2023-08-24
+TXN-00752,Daniel Ong,Female,Tops,Zara,XXL,Debit Card,SM North EDSA,1,1463.22,10,2023-02-09,2023-02-10
+TXN-00753,Liza Corpus,Female,Tops,Penshoppe,L,Credit Card,BGC,1,784.01,15,2023-10-21,2023-10-22
+TXN-00754,Isabella Tan,Male,Tops,Penshoppe,S,GCash,BGC,3,916.52,20,2023-03-12,2023-03-21
+TXN-00755,Mark Aquino,Male,Activewear,Oxygen,XL,Credit Card,Trinoma,4,1981.18,5,2023-09-29,2023-10-08
+TXN-00756,Adrian Flores,Female,Outerwear,Penshoppe,M,Cash,Ayala Makati,1,3629.64,15,2023-07-07,2023-07-14
+TXN-00757,Maria Santos,Female,Activewear,Uniqlo,S,Cash,Robinsons Galleria,2,1312.89,0,2023-07-23,2023-07-24
+TXN-00758,Sophia Chan,Female,Footwear,Oxygen,M,Credit Card,Trinoma,1,2121.39,30,2023-06-10,2023-06-11
+TXN-00759,Bryan Lim,Female,Tops,Zara,M,Credit Card,Robinsons Galleria,4,524.1,5,2023-11-29,2023-12-08
+TXN-00760,Miguel Ramos,Female,Footwear,Bench,XL,Maya,SM North EDSA,5,1956.69,20,2023-05-23,2023-06-04
+TXN-00761,Adrian Flores,Male,Footwear,Bench,S,Cash,SM Cebu,5,3219.62,0,2023-05-08,2023-05-13
+TXN-00762,Miguel Ramos,Male,Outerwear,Bench,XL,GCash,SM North EDSA,3,3500.63,0,2023-02-28,2023-03-09
+TXN-00763,Bryan Lim,Male,Tops,H&M,L,GCash,SM Cebu,4,1210.99,10,2023-01-14,2023-01-19
+TXN-00764,Camille Soriano,Female,Footwear,Uniqlo,S,Credit Card,BGC,1,1450.39,25,2023-04-06,2023-04-07
+TXN-00765,Isabella Tan,Male,Tops,Bench,XXL,Credit Card,Trinoma,1,958.06,10,2023-09-13,2023-09-22
+TXN-00766,Angela Torres,Female,Bottoms,Folded & Hung,M,Credit Card,BGC,5,1890.51,30,2023-09-23,2023-10-07
+TXN-00767,Sophia Chan,Female,Accessories,H&M,M,GCash,SM Cebu,5,549.49,10,2023-07-18,2023-07-30
+TXN-00768,Christine Bautista,Female,Footwear,Penshoppe,M,Credit Card,SM North EDSA,2,3033.4,10,2023-10-15,2023-10-26
+TXN-00769,Carlo Villanueva,Male,Bottoms,H&M,XL,Cash,BGC,5,681.14,0,2023-03-02,2023-03-09
+TXN-00770,Maria Santos,Female,Bottoms,Zara,M,Cash,SM Mall of Asia,2,1958.72,20,2023-05-15,2023-05-28
+TXN-00771,Angela Torres,Male,Footwear,Bench,S,GCash,Robinsons Galleria,1,2747.39,0,2023-05-14,2023-05-17
+TXN-00772,Kevin Navarro,Female,Outerwear,Penshoppe,S,Debit Card,Abreeza Davao,2,1956.19,25,2023-12-27,2023-12-29
+TXN-00773,Mark Aquino,Male,Dresses,SM Department Store,M,Credit Card,SM Cebu,2,979.11,30,2023-08-17,2023-08-19
+TXN-00774,Maria Santos,Male,Activewear,Uniqlo,L,GCash,SM Cebu,3,1325.26,30,2023-04-20,2023-04-29
+TXN-00775,Christine Bautista,Female,Outerwear,H&M,M,GCash,SM Mall of Asia,5,3208.01,10,2023-11-10,2023-11-13
+TXN-00776,Juan dela Cruz,Male,Bottoms,Uniqlo,S,Debit Card,Trinoma,2,638.81,15,2023-05-27,2023-05-31
+TXN-00777,Miguel Ramos,Male,Accessories,Bench,S,Maya,Trinoma,1,992.81,20,2023-12-22,2023-12-26
+TXN-00778,Isabella Tan,Female,Bottoms,Bench,M,GCash,Trinoma,4,1868.39,0,2023-09-09,2023-09-19
+TXN-00779,Bryan Lim,Female,Bottoms,Uniqlo,XL,GCash,Abreeza Davao,2,1191.17,15,2023-04-13,2023-04-22
+TXN-00780,Camille Soriano,Female,Outerwear,Penshoppe,M,Maya,Ayala Makati,5,1468.86,0,2023-03-04,2023-03-09
+TXN-00781,Mark Aquino,Female,Tops,Bench,XXL,Credit Card,SM Mall of Asia,3,1297.57,10,2023-03-11,2023-03-25
+TXN-00782,Carlo Villanueva,Female,Dresses,SM Department Store,M,Credit Card,Abreeza Davao,1,1795.1,0,2023-02-07,2023-02-13
+TXN-00783,Jose Garcia,Male,Footwear,Folded & Hung,S,Cash,BGC,3,3092.13,0,2023-08-20,2023-08-25
+TXN-00784,Mark Aquino,Male,Accessories,SM Department Store,XL,Maya,SM Mall of Asia,4,606.1,5,2023-03-30,2023-04-12
+TXN-00785,Mark Aquino,Male,Accessories,SM Department Store,M,Maya,SM Cebu,2,417.74,10,2023-08-16,2023-08-23
+TXN-00786,Christine Bautista,Female,Dresses,Penshoppe,L,Cash,Robinsons Galleria,2,2602.34,15,2023-02-14,2023-02-16
+TXN-00787,Adrian Flores,Female,Accessories,Folded & Hung,XXL,GCash,SM Mall of Asia,5,983.2,0,2023-12-16,2023-12-22
+TXN-00788,Juan dela Cruz,Male,Accessories,Penshoppe,S,Credit Card,Ayala Makati,2,393.98,10,2023-06-13,2023-06-20
+TXN-00789,Mark Aquino,Female,Tops,Folded & Hung,S,Cash,SM North EDSA,1,960.52,0,2023-12-08,2023-12-16
+TXN-00790,Camille Soriano,Female,Footwear,Folded & Hung,L,Debit Card,BGC,4,2026.48,10,2023-06-27,2023-07-07
+TXN-00791,Sophia Chan,Male,Tops,Zara,M,Cash,Abreeza Davao,3,1405.24,15,2023-12-30,2024-01-03
+TXN-00792,Bryan Lim,Female,Accessories,Folded & Hung,S,Cash,BGC,4,605.59,10,2023-02-03,2023-02-15
+TXN-00793,Carlo Villanueva,Female,Footwear,H&M,XS,GCash,BGC,2,3612.84,20,2023-10-09,2023-10-13
+TXN-00794,Carlo Villanueva,Female,Accessories,Penshoppe,XS,GCash,SM Mall of Asia,3,890.22,5,2023-10-05,2023-10-10
+TXN-00795,Mark Aquino,Male,Tops,Uniqlo,L,Cash,SM Mall of Asia,5,630.5,20,2023-05-29,2023-06-09
+TXN-00796,Camille Soriano,Female,Tops,H&M,S,GCash,Ayala Makati,4,1247.01,10,2023-06-03,2023-06-17
+TXN-00797,Angela Torres,Female,Accessories,Bench,M,GCash,Robinsons Galleria,3,530.95,10,2023-03-22,2023-04-05
+TXN-00798,Bryan Lim,Female,Tops,H&M,L,Cash,SM Mall of Asia,3,1420.1,15,2023-12-31,2024-01-02
+TXN-00799,Camille Soriano,Female,Tops,Folded & Hung,M,Cash,SM Mall of Asia,3,908.29,0,2023-12-30,2024-01-10
+TXN-00800,Maria Santos,Female,Tops,Penshoppe,XS,GCash,Robinsons Galleria,1,1283.66,15,2023-12-25,2024-01-08
+TXN-00801,Bryan Lim,Female,Activewear,SM Department Store,L,Credit Card,Ayala Makati,4,923.26,15,2023-11-23,2023-12-04
+TXN-00802,Camille Soriano,Male,Accessories,Oxygen,XS,Debit Card,Abreeza Davao,3,437.84,5,2023-03-31,2023-04-13
+TXN-00803,Camille Soriano,Female,Bottoms,Oxygen,L,Maya,BGC,4,1379.41,0,2023-07-05,2023-07-06
+TXN-00804,Rosa Mendoza,Female,Bottoms,Folded & Hung,XL,Debit Card,Abreeza Davao,3,1997.35,0,2023-09-18,2023-09-20
+TXN-00805,Camille Soriano,Male,Bottoms,H&M,M,Credit Card,SM Mall of Asia,5,1233.46,30,2023-04-25,2023-05-02
+TXN-00806,Liza Corpus,Female,Outerwear,Folded & Hung,M,Debit Card,Robinsons Galleria,5,1593.38,15,2023-03-04,2023-03-11
+TXN-00807,Miguel Ramos,Female,Accessories,Zara,M,Credit Card,SM Mall of Asia,5,629.86,0,2023-04-13,2023-04-20
+TXN-00808,Adrian Flores,Female,Tops,Bench,M,Credit Card,Trinoma,2,713.15,5,2023-03-13,2023-03-22
+TXN-00809,Ryan Pascual,Female,Tops,Uniqlo,XL,Cash,SM North EDSA,3,961.3,10,2023-05-02,2023-05-10
+TXN-00810,Carlo Villanueva,Male,Tops,Zara,XL,Cash,Abreeza Davao,2,951.12,20,2023-09-10,2023-09-11
+TXN-00811,Miguel Ramos,Female,Accessories,Penshoppe,M,GCash,Trinoma,4,563.28,0,2023-01-14,2023-01-25
+TXN-00812,Juan dela Cruz,Female,Outerwear,H&M,L,Credit Card,SM Cebu,2,2286.11,0,2023-07-04,2023-07-05
+TXN-00813,Ana Reyes,Male,Bottoms,Zara,XL,Cash,SM North EDSA,4,781.98,25,2023-10-11,2023-10-23
+TXN-00814,Juan dela Cruz,Female,Tops,Bench,XXL,GCash,SM Mall of Asia,4,1136.0,0,2023-10-21,2023-10-24
+TXN-00815,Mark Aquino,Female,Tops,H&M,M,Credit Card,Ayala Makati,4,985.16,0,2023-07-08,2023-07-10
+TXN-00816,Kevin Navarro,Female,Activewear,SM Department Store,M,GCash,Abreeza Davao,2,849.34,50,2023-08-28,2023-09-05
+TXN-00817,Mark Aquino,Female,Bottoms,Uniqlo,M,Credit Card,SM Cebu,3,1662.32,15,2023-10-10,2023-10-24
+TXN-00818,Maria Santos,Male,Outerwear,Bench,XXL,Maya,SM North EDSA,2,1173.59,0,2023-03-08,2023-03-15
+TXN-00819,Isabella Tan,Male,Accessories,Bench,S,Maya,Abreeza Davao,3,794.76,0,2023-11-10,2023-11-21
+TXN-00820,Miguel Ramos,Male,Bottoms,Uniqlo,L,Credit Card,Robinsons Galleria,3,1556.84,0,2023-02-14,2023-02-27
+TXN-00821,Maria Santos,Female,Tops,Oxygen,M,Credit Card,Ayala Makati,4,1272.69,0,2023-02-03,2023-02-09
+TXN-00822,Angela Torres,Male,Tops,Penshoppe,M,Credit Card,SM North EDSA,2,762.29,25,2023-06-08,2023-06-18
+TXN-00823,Kevin Navarro,Male,Accessories,H&M,M,Maya,Robinsons Galleria,3,729.95,10,2023-07-23,2023-08-06
+TXN-00824,Liza Corpus,Male,Outerwear,Penshoppe,XXL,Credit Card,Trinoma,5,4281.99,20,2023-09-03,2023-09-05
+TXN-00825,Rosa Mendoza,Female,Accessories,Penshoppe,S,Cash,SM Mall of Asia,3,983.65,30,2023-09-27,2023-10-06
+TXN-00826,Angela Torres,Female,Footwear,SM Department Store,L,Cash,Robinsons Galleria,5,2384.05,10,2023-07-30,2023-07-31
+TXN-00827,Carlo Villanueva,Male,Tops,Zara,S,Credit Card,SM North EDSA,2,343.42,0,2023-07-29,2023-08-02
+TXN-00828,Angela Torres,Male,Activewear,Bench,S,Credit Card,BGC,2,1252.44,10,2023-10-22,2023-10-26
+TXN-00829,Juan dela Cruz,Female,Outerwear,Uniqlo,M,Maya,SM North EDSA,2,3359.72,30,2023-02-07,2023-02-21
+TXN-00830,Maria Santos,Female,Bottoms,Bench,M,Cash,BGC,3,1803.55,20,2023-03-06,2023-03-18
+TXN-00831,Rosa Mendoza,Male,Activewear,Uniqlo,M,Credit Card,Trinoma,1,1810.29,0,2023-06-12,2023-06-22
+TXN-00832,Camille Soriano,Female,Accessories,Zara,M,Maya,SM Mall of Asia,3,551.24,15,2023-11-25,2023-12-03
+TXN-00833,Rosa Mendoza,Male,Footwear,Bench,S,Maya,BGC,3,2482.04,10,2023-02-07,2023-02-12
+TXN-00834,Jose Garcia,Male,Accessories,Penshoppe,M,Credit Card,BGC,4,564.54,30,2023-08-19,2023-08-20
+TXN-00835,Isabella Tan,Female,Outerwear,Uniqlo,XXL,Credit Card,Robinsons Galleria,4,3888.78,0,2023-08-27,2023-08-29
+TXN-00836,Bryan Lim,Male,Accessories,Oxygen,XL,Credit Card,Robinsons Galleria,3,526.98,10,2023-12-15,2023-12-26
+TXN-00837,Ana Reyes,Female,Tops,Folded & Hung,M,Debit Card,SM Mall of Asia,5,1084.74,25,2023-09-22,2023-09-27
+TXN-00838,Bryan Lim,Male,Bottoms,Bench,L,Cash,Robinsons Galleria,4,730.54,10,2023-06-26,2023-07-05
+TXN-00839,Sophia Chan,Female,Dresses,Zara,XL,Debit Card,Abreeza Davao,3,1725.78,10,2023-03-07,2023-03-17
+TXN-00840,Camille Soriano,Female,Tops,Uniqlo,XS,GCash,SM Mall of Asia,1,1462.04,0,2023-10-10,2023-10-21
+TXN-00841,Jose Garcia,Male,Bottoms,Uniqlo,XL,GCash,Ayala Makati,5,1006.84,0,2023-11-24,2023-11-25
+TXN-00842,Angela Torres,Female,Bottoms,Zara,XL,Cash,BGC,2,1538.06,5,2023-10-28,2023-10-31
+TXN-00843,Ryan Pascual,Male,Bottoms,Oxygen,S,Credit Card,SM North EDSA,3,1473.75,30,2023-04-04,2023-04-18
+TXN-00844,Angela Torres,Female,Accessories,Folded & Hung,S,Credit Card,Ayala Makati,3,880.41,0,2023-03-08,2023-03-14
+TXN-00845,Rosa Mendoza,Male,Dresses,H&M,XXL,Cash,BGC,5,2644.62,10,2023-08-10,2023-08-11
+TXN-00846,Carlo Villanueva,Male,Tops,Uniqlo,M,GCash,Abreeza Davao,4,1330.21,15,2023-09-15,2023-09-19
+TXN-00847,Daniel Ong,Male,Tops,SM Department Store,XS,Debit Card,BGC,4,755.01,0,2023-01-29,2023-02-08
+TXN-00848,Miguel Ramos,Female,Tops,Penshoppe,M,GCash,BGC,4,678.99,10,2023-03-05,2023-03-08
+TXN-00849,Angela Torres,Female,Dresses,H&M,M,GCash,BGC,2,2323.92,20,2023-09-23,2023-10-06
+TXN-00850,Carlo Villanueva,Female,Accessories,Uniqlo,L,Cash,Trinoma,5,806.52,25,2023-03-20,2023-04-03
+TXN-00851,Adrian Flores,Male,Bottoms,Zara,L,Credit Card,Abreeza Davao,5,1807.57,15,2023-06-05,2023-06-17
+TXN-00852,Kevin Navarro,Female,Outerwear,Penshoppe,XXL,Cash,SM Cebu,4,1142.6,15,2023-03-26,2023-04-09
+TXN-00853,Bryan Lim,Male,Dresses,Penshoppe,M,GCash,SM Cebu,4,763.21,0,2023-03-24,2023-03-31
+TXN-00854,Mark Aquino,Female,Outerwear,Oxygen,M,Debit Card,SM Cebu,1,3523.64,30,2023-06-15,2023-06-17
+TXN-00855,Camille Soriano,Male,Dresses,Bench,M,GCash,SM Mall of Asia,1,2809.23,0,2023-12-30,2024-01-04
+TXN-00856,Carlo Villanueva,Male,Bottoms,H&M,M,Cash,Robinsons Galleria,3,1995.14,20,2023-04-26,2023-04-29
+TXN-00857,Sophia Chan,Male,Outerwear,Penshoppe,S,Credit Card,Abreeza Davao,3,3986.07,0,2023-06-27,2023-07-07
+TXN-00858,Ryan Pascual,Female,Footwear,Bench,XXL,GCash,Ayala Makati,5,2187.71,30,2023-09-23,2023-09-27
+TXN-00859,Ryan Pascual,Female,Outerwear,Bench,XL,Credit Card,Trinoma,5,1392.77,20,2023-05-26,2023-06-05
+TXN-00860,Rosa Mendoza,Male,Accessories,Bench,M,Maya,Ayala Makati,2,706.0,20,2023-02-10,2023-02-24
+TXN-00861,Carlo Villanueva,Female,Outerwear,SM Department Store,L,Maya,Ayala Makati,2,4489.32,0,2023-05-09,2023-05-23
+TXN-00862,Maria Santos,Female,Accessories,Penshoppe,S,GCash,Ayala Makati,1,553.94,10,2023-04-11,2023-04-18
+TXN-00863,Camille Soriano,Female,Tops,Folded & Hung,M,Credit Card,Trinoma,3,1131.8,15,2023-11-22,2023-12-03
+TXN-00864,Sophia Chan,Male,Footwear,H&M,L,Credit Card,SM Cebu,1,3689.96,20,2023-10-10,2023-10-19
+TXN-00865,Camille Soriano,Male,Activewear,Uniqlo,M,Cash,Ayala Makati,1,567.99,0,2023-05-21,2023-05-27
+TXN-00866,Juan dela Cruz,Female,Dresses,H&M,XXL,Credit Card,Trinoma,3,2509.74,50,2023-03-06,2023-03-13
+TXN-00867,Carlo Villanueva,Male,Tops,H&M,L,Credit Card,Trinoma,2,651.04,25,2023-11-17,2023-11-30
+TXN-00868,Kevin Navarro,Male,Tops,Zara,M,GCash,Robinsons Galleria,3,748.81,0,2023-06-05,2023-06-17
+TXN-00869,Angela Torres,Female,Tops,Penshoppe,L,GCash,Trinoma,4,473.68,20,2023-11-11,2023-11-14
+TXN-00870,Kevin Navarro,Female,Accessories,Uniqlo,S,Cash,SM Cebu,4,623.93,10,2023-10-01,2023-10-14
+TXN-00871,Mark Aquino,Male,Outerwear,Oxygen,M,Credit Card,Ayala Makati,4,3262.71,10,2023-02-17,2023-03-01
+TXN-00872,Camille Soriano,Male,Tops,Oxygen,M,Cash,Trinoma,5,1250.02,5,2023-09-15,2023-09-27
+TXN-00873,Jose Garcia,Female,Footwear,Oxygen,M,Cash,SM Mall of Asia,2,1342.95,10,2023-11-25,2023-11-27
+TXN-00874,Miguel Ramos,Male,Outerwear,Uniqlo,L,Maya,Trinoma,2,1314.87,20,2023-03-28,2023-04-06
+TXN-00875,Rosa Mendoza,Male,Accessories,SM Department Store,M,Cash,SM North EDSA,5,895.67,10,2023-10-31,2023-11-12
+TXN-00876,Angela Torres,Male,Footwear,Uniqlo,L,Credit Card,SM North EDSA,1,2782.07,15,2023-10-25,2023-10-31
+TXN-00877,Ana Reyes,Female,Footwear,Uniqlo,L,Cash,SM North EDSA,4,1569.66,15,2023-03-20,2023-03-21
+TXN-00878,Mark Aquino,Female,Footwear,Penshoppe,M,Maya,Trinoma,4,3720.05,20,2023-03-29,2023-03-31
+TXN-00879,Bryan Lim,Male,Bottoms,H&M,XL,GCash,SM Cebu,1,713.68,0,2023-12-04,2023-12-11
+TXN-00880,Angela Torres,Male,Footwear,Penshoppe,S,Cash,Ayala Makati,3,2274.68,25,2023-11-16,2023-11-20
+TXN-00881,Carlo Villanueva,Male,Accessories,Penshoppe,S,GCash,Abreeza Davao,3,402.18,10,2023-11-06,2023-11-20
+TXN-00882,Ana Reyes,Female,Dresses,SM Department Store,M,GCash,Abreeza Davao,2,1211.78,0,2023-06-22,2023-06-24
+TXN-00883,Angela Torres,Male,Accessories,Penshoppe,M,Debit Card,Abreeza Davao,5,206.52,0,2023-10-16,2023-10-22
+TXN-00884,Patricia Cruz,Male,Outerwear,Bench,XS,Cash,SM Cebu,2,4217.53,10,2023-01-22,2023-02-01
+TXN-00885,Maria Santos,Female,Tops,Bench,L,Maya,Robinsons Galleria,3,1380.45,25,2023-01-15,2023-01-28
+TXN-00886,Christine Bautista,Male,Footwear,Oxygen,M,Debit Card,BGC,1,2967.35,5,2023-02-11,2023-02-21
+TXN-00887,Liza Corpus,Female,Tops,H&M,M,Debit Card,SM Mall of Asia,2,488.57,20,2023-01-24,2023-02-03
+TXN-00888,Mark Aquino,Male,Tops,Uniqlo,XXL,GCash,SM Mall of Asia,4,829.08,0,2023-11-25,2023-12-02
+TXN-00889,Ana Reyes,Male,Accessories,SM Department Store,L,GCash,SM North EDSA,4,475.45,10,2023-10-23,2023-11-05
+TXN-00890,Bryan Lim,Male,Activewear,SM Department Store,XL,Credit Card,SM North EDSA,1,1380.36,50,2023-05-16,2023-05-22
+TXN-00891,Christine Bautista,Female,Tops,Penshoppe,S,Maya,Trinoma,3,1065.73,20,2023-11-30,2023-12-01
+TXN-00892,Jose Garcia,Female,Bottoms,Zara,L,GCash,Abreeza Davao,4,1135.46,0,2023-04-18,2023-04-29
+TXN-00893,Maria Santos,Female,Outerwear,SM Department Store,XL,GCash,Trinoma,4,1999.39,10,2023-10-20,2023-10-25
+TXN-00894,Juan dela Cruz,Male,Tops,Zara,L,Credit Card,BGC,5,1313.36,0,2023-08-02,2023-08-15
+TXN-00895,Sophia Chan,Female,Footwear,Bench,L,GCash,Abreeza Davao,2,1436.49,10,2023-11-13,2023-11-21
+TXN-00896,Patricia Cruz,Male,Accessories,Oxygen,M,Maya,SM North EDSA,3,506.75,20,2023-11-24,2023-12-02
+TXN-00897,Daniel Ong,Male,Accessories,H&M,S,Cash,Ayala Makati,2,585.57,20,2023-01-16,2023-01-20
+TXN-00898,Carlo Villanueva,Female,Tops,Penshoppe,M,Maya,Robinsons Galleria,3,583.65,0,2023-09-12,2023-09-18
+TXN-00899,Daniel Ong,Male,Bottoms,Uniqlo,M,GCash,Trinoma,4,1356.88,30,2023-11-18,2023-11-27
+TXN-00900,Miguel Ramos,Male,Outerwear,Bench,XL,Maya,Robinsons Galleria,5,3298.25,10,2023-10-07,2023-10-14
+TXN-00901,Sophia Chan,Male,Footwear,Bench,S,Credit Card,Robinsons Galleria,2,3975.61,5,2023-05-29,2023-06-05
+TXN-00902,Bryan Lim,Male,Tops,Zara,XXL,Credit Card,Robinsons Galleria,4,653.28,10,2023-11-25,2023-11-28
+TXN-00903,Adrian Flores,Male,Outerwear,Bench,XXL,Debit Card,SM North EDSA,3,4910.78,15,2023-06-04,2023-06-15
+TXN-00904,Sophia Chan,Female,Tops,Uniqlo,S,Credit Card,SM Mall of Asia,2,1088.88,10,2023-09-05,2023-09-15
+TXN-00905,Jose Garcia,Male,Accessories,H&M,M,Maya,SM North EDSA,2,418.58,10,2023-05-06,2023-05-17
+TXN-00906,Miguel Ramos,Female,Tops,Bench,XL,Credit Card,Robinsons Galleria,4,978.11,10,2023-12-17,2023-12-24
+TXN-00907,Camille Soriano,Female,Activewear,Folded & Hung,XXL,GCash,SM North EDSA,2,1527.7,0,2023-07-27,2023-07-29
+TXN-00908,Mark Aquino,Male,Bottoms,Penshoppe,M,Credit Card,Robinsons Galleria,5,1616.0,20,2023-06-02,2023-06-15
+TXN-00909,Carlo Villanueva,Male,Bottoms,Penshoppe,M,GCash,SM Cebu,5,572.57,10,2023-08-21,2023-08-31
+TXN-00910,Patricia Cruz,Male,Tops,Penshoppe,M,Credit Card,Abreeza Davao,4,1026.69,0,2023-02-07,2023-02-12
+TXN-00911,Ana Reyes,Female,Bottoms,Penshoppe,L,Cash,SM Mall of Asia,3,1244.09,20,2023-12-19,2024-01-01
+TXN-00912,Juan dela Cruz,Male,Dresses,Bench,M,Credit Card,SM Cebu,4,2768.97,30,2023-01-31,2023-02-04
+TXN-00913,Ryan Pascual,Female,Activewear,Zara,L,Cash,Ayala Makati,5,928.29,30,2023-03-22,2023-04-03
+TXN-00914,Maria Santos,Male,Bottoms,Folded & Hung,S,Debit Card,SM North EDSA,1,1697.29,5,2023-08-14,2023-08-16
+TXN-00915,Angela Torres,Female,Bottoms,Penshoppe,XS,Debit Card,Ayala Makati,1,1409.6,0,2023-08-01,2023-08-03
+TXN-00916,Christine Bautista,Male,Accessories,Zara,M,Credit Card,Trinoma,2,480.86,10,2023-09-05,2023-09-10
+TXN-00917,Jose Garcia,Male,Dresses,Zara,M,GCash,SM North EDSA,2,2126.88,0,2023-08-26,2023-08-29
+TXN-00918,Ana Reyes,Female,Footwear,SM Department Store,M,Credit Card,BGC,1,2785.85,30,2023-04-15,2023-04-22
+TXN-00919,Angela Torres,Female,Bottoms,Uniqlo,M,GCash,BGC,5,1515.65,0,2023-06-24,2023-07-06
+TXN-00920,Carlo Villanueva,Male,Bottoms,Penshoppe,M,Maya,Abreeza Davao,2,1580.39,0,2023-11-07,2023-11-20
+TXN-00921,Sophia Chan,Female,Accessories,Penshoppe,S,Debit Card,SM Cebu,4,726.35,10,2023-03-15,2023-03-26
+TXN-00922,Carlo Villanueva,Female,Tops,Zara,M,Credit Card,Abreeza Davao,4,1305.0,5,2023-06-10,2023-06-13
+TXN-00923,Ana Reyes,Female,Accessories,SM Department Store,XXL,Maya,Trinoma,5,701.6,20,2023-06-13,2023-06-25
+TXN-00924,Adrian Flores,Female,Bottoms,Penshoppe,M,Credit Card,Robinsons Galleria,2,1854.11,10,2023-06-26,2023-07-03
+TXN-00925,Ana Reyes,Male,Outerwear,Uniqlo,M,Debit Card,Abreeza Davao,4,3584.36,0,2023-07-24,2023-07-30
+TXN-00926,Angela Torres,Male,Tops,Oxygen,L,Cash,Abreeza Davao,2,669.72,0,2023-03-08,2023-03-14
+TXN-00927,Kevin Navarro,Male,Footwear,SM Department Store,XXL,GCash,BGC,2,2209.63,10,2023-07-09,2023-07-11
+TXN-00928,Kevin Navarro,Female,Footwear,Folded & Hung,S,GCash,Robinsons Galleria,4,2653.64,0,2023-09-21,2023-09-23
+TXN-00929,Miguel Ramos,Female,Accessories,Zara,L,GCash,BGC,1,784.89,15,2023-10-15,2023-10-16
+TXN-00930,Maria Santos,Male,Tops,Uniqlo,L,Cash,SM North EDSA,4,407.16,10,2023-02-24,2023-03-01
+TXN-00931,Daniel Ong,Male,Footwear,H&M,L,Debit Card,Robinsons Galleria,5,1743.35,20,2023-06-13,2023-06-21
+TXN-00932,Carlo Villanueva,Female,Footwear,Zara,S,Cash,SM Cebu,3,3190.94,30,2023-05-04,2023-05-10
+TXN-00933,Kevin Navarro,Female,Footwear,Bench,L,GCash,Abreeza Davao,4,1361.05,30,2023-08-27,2023-09-09
+TXN-00934,Daniel Ong,Female,Accessories,H&M,S,Cash,BGC,2,304.73,30,2023-03-04,2023-03-09
+TXN-00935,Carlo Villanueva,Male,Accessories,Zara,L,Credit Card,Robinsons Galleria,2,630.53,0,2023-05-17,2023-05-19
+TXN-00936,Juan dela Cruz,Male,Outerwear,Bench,L,GCash,Trinoma,4,4884.96,0,2023-08-19,2023-08-22
+TXN-00937,Jose Garcia,Male,Bottoms,SM Department Store,S,Credit Card,Trinoma,3,1295.28,5,2023-05-07,2023-05-09
+TXN-00938,Angela Torres,Female,Outerwear,H&M,XL,Cash,Abreeza Davao,4,4652.95,25,2023-03-14,2023-03-17
+TXN-00939,Liza Corpus,Male,Footwear,Folded & Hung,XS,Cash,SM Cebu,3,3456.51,50,2023-02-19,2023-02-26
+TXN-00940,Liza Corpus,Female,Tops,Bench,XL,Credit Card,Ayala Makati,3,607.36,25,2023-01-26,2023-02-03
+TXN-00941,Daniel Ong,Male,Tops,Penshoppe,M,Maya,BGC,5,1288.63,0,2023-05-29,2023-06-07
+TXN-00942,Adrian Flores,Female,Bottoms,H&M,S,Maya,SM Cebu,2,1221.77,30,2023-07-16,2023-07-25
+TXN-00943,Adrian Flores,Female,Outerwear,Penshoppe,S,Cash,SM Mall of Asia,2,4224.95,10,2023-11-12,2023-11-21
+TXN-00944,Christine Bautista,Female,Accessories,Zara,XXL,Credit Card,SM Mall of Asia,3,796.25,0,2023-08-03,2023-08-10
+TXN-00945,Ryan Pascual,Male,Outerwear,Zara,S,Cash,SM Mall of Asia,2,2353.86,10,2023-05-08,2023-05-10
+TXN-00946,Ryan Pascual,Male,Footwear,Bench,S,Cash,Abreeza Davao,1,1167.54,0,2023-03-23,2023-03-24
+TXN-00947,Mark Aquino,Male,Bottoms,H&M,M,GCash,Trinoma,3,1943.34,10,2023-06-17,2023-06-19
+TXN-00948,Jose Garcia,Female,Tops,H&M,L,GCash,SM North EDSA,2,467.91,5,2023-10-23,2023-10-29
+TXN-00949,Juan dela Cruz,Female,Bottoms,Uniqlo,M,Cash,BGC,1,1948.75,10,2023-06-10,2023-06-19
+TXN-00950,Sophia Chan,Female,Bottoms,Oxygen,S,Cash,Trinoma,5,1789.21,15,2023-04-08,2023-04-10
+TXN-00951,Camille Soriano,Female,Tops,SM Department Store,M,Cash,SM North EDSA,2,1168.06,25,2023-03-23,2023-04-02
+TXN-00952,Adrian Flores,Female,Tops,Zara,S,Maya,SM North EDSA,1,1474.93,15,2023-09-13,2023-09-23
+TXN-00953,Miguel Ramos,Male,Footwear,Zara,S,Debit Card,Trinoma,4,3894.26,10,2023-09-21,2023-10-04
+TXN-00954,Rosa Mendoza,Female,Accessories,Uniqlo,M,Cash,BGC,4,842.67,20,2023-08-28,2023-09-03
+TXN-00955,Juan dela Cruz,Male,Activewear,Oxygen,L,Cash,Abreeza Davao,1,1047.66,30,2023-09-13,2023-09-27
+TXN-00956,Bryan Lim,Male,Dresses,Zara,S,Maya,SM Cebu,3,2496.64,0,2023-06-07,2023-06-14
+TXN-00957,Maria Santos,Female,Accessories,Zara,M,Debit Card,SM North EDSA,3,210.13,10,2023-09-12,2023-09-13
+TXN-00958,Daniel Ong,Male,Bottoms,SM Department Store,M,Credit Card,Ayala Makati,2,1303.86,0,2023-01-12,2023-01-17
+TXN-00959,Ana Reyes,Male,Accessories,Penshoppe,XXL,Cash,Trinoma,4,562.83,0,2023-02-16,2023-02-23
+TXN-00960,Ryan Pascual,Female,Outerwear,SM Department Store,XXL,Cash,Trinoma,3,3690.31,15,2023-07-21,2023-07-28
+TXN-00961,Kevin Navarro,Male,Tops,Penshoppe,XL,GCash,SM Mall of Asia,3,1105.81,25,2023-09-16,2023-09-29
+TXN-00962,Miguel Ramos,Female,Bottoms,Penshoppe,S,Credit Card,SM Cebu,4,1375.84,0,2023-08-23,2023-08-25
+TXN-00963,Liza Corpus,Male,Outerwear,Penshoppe,S,Cash,SM Mall of Asia,5,4288.67,20,2023-05-04,2023-05-16
+TXN-00964,Jose Garcia,Male,Bottoms,Folded & Hung,M,GCash,Trinoma,3,1909.44,25,2023-04-21,2023-04-30
+TXN-00965,Maria Santos,Male,Footwear,SM Department Store,M,Cash,Trinoma,1,1145.71,30,2023-10-26,2023-10-30
+TXN-00966,Liza Corpus,Male,Footwear,Zara,M,Maya,SM North EDSA,2,1547.23,0,2023-06-30,2023-07-10
+TXN-00967,Carlo Villanueva,Female,Tops,Zara,L,Credit Card,SM Cebu,3,329.03,30,2023-01-25,2023-02-03
+TXN-00968,Ryan Pascual,Male,Bottoms,H&M,XL,Cash,Robinsons Galleria,3,1825.35,5,2023-01-26,2023-01-29
+TXN-00969,Ana Reyes,Female,Bottoms,Oxygen,XL,GCash,Ayala Makati,5,1341.11,10,2023-05-25,2023-06-05
+TXN-00970,Miguel Ramos,Female,Tops,Uniqlo,M,Credit Card,BGC,1,1397.31,0,2023-09-11,2023-09-18
+TXN-00971,Jose Garcia,Female,Tops,Uniqlo,L,Debit Card,SM North EDSA,2,564.64,0,2023-11-02,2023-11-05
+TXN-00972,Ryan Pascual,Female,Outerwear,Bench,M,GCash,Trinoma,3,1251.87,20,2023-12-01,2023-12-04
+TXN-00973,Sophia Chan,Female,Bottoms,SM Department Store,S,Credit Card,BGC,2,1734.78,10,2023-12-11,2023-12-16
+TXN-00974,Miguel Ramos,Male,Footwear,Zara,L,GCash,SM North EDSA,4,3709.04,0,2023-08-29,2023-09-03
+TXN-00975,Miguel Ramos,Male,Bottoms,Uniqlo,XS,Credit Card,Ayala Makati,3,952.29,0,2023-05-27,2023-06-01
+TXN-00976,Christine Bautista,Male,Dresses,Bench,M,Debit Card,Trinoma,3,1578.91,15,2023-10-02,2023-10-10
+TXN-00977,Ana Reyes,Female,Bottoms,SM Department Store,M,Credit Card,Ayala Makati,4,708.67,0,2023-01-05,2023-01-08
+TXN-00978,Adrian Flores,Male,Bottoms,Bench,L,GCash,BGC,5,1918.39,20,2023-02-25,2023-02-27
+TXN-00979,Sophia Chan,Female,Dresses,Zara,L,Cash,Robinsons Galleria,3,1329.48,0,2023-08-09,2023-08-12
+TXN-00980,Carlo Villanueva,Female,Outerwear,Folded & Hung,M,Credit Card,SM North EDSA,2,2969.5,0,2023-03-10,2023-03-17
+TXN-00981,Bryan Lim,Male,Tops,Uniqlo,XL,Maya,Abreeza Davao,1,415.63,5,2023-05-16,2023-05-21
+TXN-00982,Sophia Chan,Female,Outerwear,Penshoppe,M,Maya,SM North EDSA,2,4548.04,10,2023-07-07,2023-07-14
+TXN-00983,Bryan Lim,Male,Footwear,Zara,M,Cash,SM Mall of Asia,5,1233.12,5,2023-07-26,2023-07-31
+TXN-00984,Carlo Villanueva,Male,Footwear,SM Department Store,L,Cash,SM Cebu,1,2250.66,5,2023-07-07,2023-07-15
+TXN-00985,Patricia Cruz,Female,Tops,H&M,L,Maya,SM Cebu,2,1103.58,50,2023-01-24,2023-02-06
+TXN-00986,Juan dela Cruz,Female,Tops,Folded & Hung,XXL,Debit Card,SM Mall of Asia,2,1190.77,15,2023-07-25,2023-07-27
+TXN-00987,Christine Bautista,Female,Accessories,Bench,S,Cash,Trinoma,4,955.78,0,2023-01-27,2023-02-02
+TXN-00988,Patricia Cruz,Male,Footwear,H&M,L,Credit Card,SM Cebu,5,2140.21,10,2023-10-19,2023-10-24
+TXN-00989,Patricia Cruz,Male,Bottoms,Zara,L,Credit Card,Ayala Makati,4,1612.4,25,2023-10-15,2023-10-19
+TXN-00990,Christine Bautista,Female,Accessories,SM Department Store,XL,Maya,BGC,1,322.62,5,2023-04-10,2023-04-22
+TXN-00991,Mark Aquino,Female,Outerwear,Bench,S,Cash,BGC,4,2658.54,0,2023-07-05,2023-07-16
+TXN-00992,Christine Bautista,Female,Tops,SM Department Store,L,Cash,SM Cebu,5,417.83,20,2023-10-11,2023-10-19
+TXN-00993,Camille Soriano,Male,Accessories,H&M,L,Maya,SM Cebu,3,590.48,15,2023-05-28,2023-06-07
+TXN-00994,Juan dela Cruz,Female,Tops,Uniqlo,M,Cash,SM Mall of Asia,3,788.74,10,2023-02-07,2023-02-17
+TXN-00995,Rosa Mendoza,Male,Outerwear,Bench,M,Credit Card,Trinoma,1,4805.09,0,2023-07-17,2023-07-21
+TXN-00996,Jose Garcia,Male,Accessories,SM Department Store,M,Credit Card,Robinsons Galleria,3,225.17,0,2023-09-16,2023-09-24
+TXN-00997,Ana Reyes,Female,Activewear,Bench,L,Credit Card,SM Cebu,4,1054.79,15,2023-08-19,2023-08-21
+TXN-00998,Bryan Lim,Male,Tops,Penshoppe,XL,Credit Card,Abreeza Davao,1,831.06,0,2023-10-09,2023-10-12
+TXN-00999,Adrian Flores,Female,Tops,Penshoppe,L,GCash,SM Cebu,5,1439.67,10,2023-05-24,2023-05-29
+TXN-01000,Daniel Ong,Male,Bottoms,Oxygen,L,Cash,Robinsons Galleria,1,1782.18,10,2023-11-16,2023-11-17
